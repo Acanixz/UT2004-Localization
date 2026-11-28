@@ -1,14 +1,14 @@
 ﻿[ASCriticalObjectiveVolume2]
 ; EN: LocationName="Subway station entrance"
-LocationName="Subway station entrance"
+LocationName="Entrada da estação de metrô"
 
 [ASCriticalObjectiveVolume3]
 ; EN: LocationName="Subway train"
-LocationName="Subway train"
+LocationName="Trem do metrô"
 
 [ASCriticalObjectiveVolume4]
 ; EN: LocationName="Boarding station"
-LocationName="Boarding station"
+LocationName="Estação de embarque"
 
 [Action_DISPLAYMESSAGE0]
 ; EN: Message="5..."
@@ -32,167 +32,167 @@ Message="1..."
 
 [DestroyableObjective_SM0]
 ; EN: ObjectiveName="Gate Lock"
-ObjectiveName="Gate Lock"
+ObjectiveName="Trava do Portão"
 ; EN: DestructionMessage="Gate Lock Destroyed!"
-DestructionMessage="Gate Lock Destroyed!"
+DestructionMessage="Trava do Portão Destruída!"
 ; EN: ObjectiveDescription="Destroy the gate Lock"
-ObjectiveDescription="Destroy the gate Lock"
+ObjectiveDescription="Destrua a Trava do Portão"
 ; EN: Objective_Info_Attacker="Destroy Gate Lock"
-Objective_Info_Attacker="Destroy Gate Lock"
+Objective_Info_Attacker="Destrua a Trava do Portão"
 ; EN: Objective_Info_Defender="Defend Gate Lock"
-Objective_Info_Defender="Defend Gate Lock"
+Objective_Info_Defender="Defenda a Trava do Portão"
 
 [DestroyableObjective_SM1]
 ; EN: ObjectiveName="barricade"
-ObjectiveName="barricade"
+ObjectiveName="barricada"
 ; EN: DestructionMessage="barricade destroyed!"
-DestructionMessage="barricade destroyed!"
+DestructionMessage="barricada destruída!"
 ; EN: ObjectiveDescription="Destroy the barricade"
-ObjectiveDescription="Destroy the barricade"
+ObjectiveDescription="Destrua a barricada"
 ; EN: Objective_Info_Attacker="Destroy barricade"
-Objective_Info_Attacker="Destroy barricade"
+Objective_Info_Attacker="Destrua a barricada"
 ; EN: Objective_Info_Defender="Defend barricade"
-Objective_Info_Defender="Defend barricade"
+Objective_Info_Defender="Defenda a barricada"
 
 [DestroyableObjective_SM2]
 ; EN: ObjectiveName="Gate Lock"
-ObjectiveName="Gate Lock"
+ObjectiveName="Trava do Portão"
 ; EN: DestructionMessage="Gate Lock Destroyed!"
-DestructionMessage="Gate Lock Destroyed!"
+DestructionMessage="Trava do Portão Destruída!"
 ; EN: ObjectiveDescription="Destroy the gate Lock"
-ObjectiveDescription="Destroy the gate Lock"
+ObjectiveDescription="Destrua a Trava do Portão"
 ; EN: Objective_Info_Attacker="Destroy Gate Lock"
-Objective_Info_Attacker="Destroy Gate Lock"
+Objective_Info_Attacker="Destrua a Trava do Portão"
 ; EN: Objective_Info_Defender="Defend Gate Lock"
-Objective_Info_Defender="Defend Gate Lock"
+Objective_Info_Defender="Defenda a Trava do Portão"
 
 [HoldObjective0]
 ; EN: ObjectiveName="Explosive #2"
-ObjectiveName="Explosive #2"
+ObjectiveName="Explosivo #2"
 ; EN: DestructionMessage="The explosives are in place!"
-DestructionMessage="The explosives are in place!"
+DestructionMessage="Os explosivos estão em posição!"
 ; EN: ObjectiveDescription="Plant an explosive"
-ObjectiveDescription="Plant an explosive"
+ObjectiveDescription="Plante um explosivo"
 ; EN: Objective_Info_Attacker="Destroy Command Center"
-Objective_Info_Attacker="Destroy Command Center"
+Objective_Info_Attacker="Destrua o Centro de Comando"
 ; EN: Objective_Info_Defender="Defend Command Center"
-Objective_Info_Defender="Defend Command Center"
+Objective_Info_Defender="Defenda o Centro de Comando"
 
 [HoldObjective1]
 ; EN: ObjectiveName="Forward outpost"
-ObjectiveName="Forward outpost"
+ObjectiveName="Posto Avançado"
 ; EN: DestructionMessage="Forward outpost taken!"
-DestructionMessage="Forward outpost taken!"
+DestructionMessage="Posto Avançado tomado!"
 ; EN: ObjectiveDescription="Take the forward outpost "
-ObjectiveDescription="Take the forward outpost "
+ObjectiveDescription="Tome o posto avançado"
 ; EN: Objective_Info_Attacker="Secure forward outpost"
-Objective_Info_Attacker="Secure forward outpost"
+Objective_Info_Attacker="Capture o posto avançado"
 ; EN: Objective_Info_Defender="Defend forward outpost"
-Objective_Info_Defender="Defend forward outpost"
+Objective_Info_Defender="Defenda o posto avançado"
 
 [HoldObjective2]
 ; EN: ObjectiveName="Explosive #1"
-ObjectiveName="Explosive #1"
+ObjectiveName="Explosivo #1"
 ; EN: DestructionMessage="The explosives are in place!"
-DestructionMessage="The explosives are in place!"
+DestructionMessage="Os explosivos estão em posição!"
 ; EN: ObjectiveDescription="Plant an explosive"
-ObjectiveDescription="Plant an explosive"
+ObjectiveDescription="Plante um explosivo"
 ; EN: Objective_Info_Attacker="Destroy Command Center"
-Objective_Info_Attacker="Destroy Command Center"
+Objective_Info_Attacker="Destrua o Centro de Comando"
 ; EN: Objective_Info_Defender="Defend Command Center"
-Objective_Info_Defender="Defend Command Center"
+Objective_Info_Defender="Defenda o Centro de Comando"
 
 [LevelInfo0]
 ; EN: Title="The Fallen City"
-Title="The Fallen City"
+Title="A Cidade em Ruínas"
 
 [LevelSummary]
 ; EN: Title="The Fallen City"
-Title="The Fallen City"
+Title="A Cidade em Ruínas"
 ; EN: Description="Following the human/Skaarj war, many of Earth's cities lay in ruins.  When the New Earth Government attempted to assert its authority over these areas, they were confronted by many rebel groups, often covertly financed by the great corporations, which had established bases in the destroyed cities. This scenario recreates the destruction of a rebel command center by NEG forces. In keeping with the historical battle, the attacker's insertion point is a distance away from the command center, because of the heavy anti-aircraft protection around the bunker."
-Description="Following the human/Skaarj war, many of Earth's cities lay in ruins.  When the New Earth Government attempted to assert its authority over these areas, they were confronted by many rebel groups, often covertly financed by the great corporations, which had established bases in the destroyed cities. This scenario recreates the destruction of a rebel command center by NEG forces. In keeping with the historical battle, the attacker's insertion point is a distance away from the command center, because of the heavy anti-aircraft protection around the bunker."
+Description="Após a guerra entre humanos e Skaarj, muitas das cidades da Terra estavam em ruínas. Quando o Novo Governo da Terra tentou estabelecer sua autoridade sobre estas áreas, eles foram confrontados por muitos grupos rebeldes, frequentemente financiados de forma clandestina pelas grandes corporações, que haviam estabelecido bases nas cidades destruídas. Este cenário recria a destruição de um centro de comando rebelde por forças do NEG. Mantendo-se fiel à batalha histórica, o ponto de inserção dos atacantes está a uma distância considerável do centro de comando, devido à proteção pesada contra ataques aéreos ao redor do bunker."
 
 [SceneSubtitles1]
 ; EN: SubTitles=("Following the human/Skaarj war, many of Earth's cities lay in ruins.  When the New Earth Government attempted to assert its authority over these areas,","they were confronted by many rebel groups, often covertly financed by the great corporations, which had established bases in the destroyed cities.","This scenario recreates the destruction of a rebel command center by NEG forces. ","In keeping with the historical battle, the attackers' insertion point is a distance away from the command center, because of the heavy anti-aircraft protection around the bunker. ","The attackers must first make their way through the streets on foot and clear out any resistance they find. They must destroy the barricade in order to proceed to the next objective.","Next, they must take out the forward outpost. When the area is clear, a shipment of heavier cargo will be dropped in to help you proceed.","The defenders are nestled deep within this hardened bunker. You will have to bypass the defenses and infiltrate the bunker to reach their command center.","Reach the underground command center and place explosives to destroy the entire base. This should bring the resistance to its knees.")
-SubTitles=("Following the human/Skaarj war, many of Earth's cities lay in ruins.  When the New Earth Government attempted to assert its authority over these areas,","they were confronted by many rebel groups, often covertly financed by the great corporations, which had established bases in the destroyed cities.","This scenario recreates the destruction of a rebel command center by NEG forces. ","In keeping with the historical battle, the attackers' insertion point is a distance away from the command center, because of the heavy anti-aircraft protection around the bunker. ","The attackers must first make their way through the streets on foot and clear out any resistance they find. They must destroy the barricade in order to proceed to the next objective.","Next, they must take out the forward outpost. When the area is clear, a shipment of heavier cargo will be dropped in to help you proceed.","The defenders are nestled deep within this hardened bunker. You will have to bypass the defenses and infiltrate the bunker to reach their command center.","Reach the underground command center and place explosives to destroy the entire base. This should bring the resistance to its knees.")
+SubTitles=("Após a guerra entre humanos e Skaarj, muitas das cidades da Terra estavam em ruínas. Quando o Novo Governo da Terra tentou estabelecer sua autoridade sobre estas áreas,","eles foram confrontados por muitos grupos rebeldes, frequentemente financiados de forma clandestina pelas grandes corporações, que haviam estabelecido bases nas cidades destruídas.","Este cenário recria a destruição de um centro de comando rebelde por forças do NEG. ","Mantendo-se fiel à batalha histórica, o ponto de inserção dos atacantes está a uma distância considerável do centro de comando, devido à proteção pesada contra ataques aéreos ao redor do bunker. ","Os atacantes devem primeiro fazer o caminho através das ruas a pé e limpar qualquer resistência que encontrarem. Devem destruir a barricada para prosseguir para o próximo objetivo.","Em seguida, devem eliminar o posto avançado. Quando a área estiver limpa, uma remessa de carga mais pesada será largada para ajudá-los a prosseguir.","Os defensores estão escondidos profundamente dentro deste bunker reforçado. Você terá que contornar as defesas e invadir o bunker para alcançar seu centro de comando.","Chegue ao centro de comando subterrâneo e coloque explosivos para destruir toda a base. Isso deve levar a resistência ao seu fim.")
 
 [Trigger_ASMessageTrigger0]
 ; EN: Message="Bunker infiltrated!"
-Message="Bunker infiltrated!"
+Message="Bunker infiltrado!"
 
 [Trigger_ASMessageTrigger2]
 ; EN: Message="Command center destroyed!"
-Message="Command center destroyed!"
+Message="Centro de comando destruido!"
 
 [Trigger_ASMessageTrigger3]
 ; EN: Message="Explosives Set!!!"
-Message="Explosives Set!!!"
+Message="Explosivos Posicionados!!!"
 
 [Volume0]
 ; EN: LocationName="Forward outpost"
-LocationName="Forward outpost"
+LocationName="Posto Avançado"
 
 [Volume1]
 ; EN: LocationName="Attackers drop zone"
-LocationName="Attackers drop zone"
+LocationName="Zona de desembarque dos atacantes"
 
 [Volume10]
 ; EN: LocationName="Stairs"
-LocationName="Stairs"
+LocationName="Escadas"
 
 [Volume11]
 ; EN: LocationName="Subway station lobby"
-LocationName="Subway station lobby"
+LocationName="Lobby da estação de metrô"
 
 [Volume12]
 ; EN: LocationName="Station roof"
-LocationName="Station roof"
+LocationName="Telhado da estação"
 
 [Volume13]
 ; EN: LocationName="Vents"
-LocationName="Vents"
+LocationName="Ventilação"
 
 [Volume14]
 ; EN: LocationName="Subway train"
-LocationName="Subway train"
+LocationName="Estação de metrô"
 
 [Volume15]
 ; EN: LocationName="Subway tracks"
-LocationName="Subway tracks"
+LocationName="Trilhos do metrô"
 
 [Volume2]
 ; EN: LocationName="Rebel look out"
-LocationName="Rebel look out"
+LocationName="Ponto de observação rebelde"
 
 [Volume3]
 ; EN: LocationName="Caudle Ave."
-LocationName="Caudle Ave."
+LocationName="Avenida Caudle"
 
 [Volume4]
 ; EN: LocationName="Attackers drop zone"
-LocationName="Attackers drop zone"
+LocationName="Zona de desembarque dos atacantes"
 
 [Volume5]
 ; EN: LocationName="Boarding station"
-LocationName="Boarding station"
+LocationName="Estação de embarque"
 
 [Volume6]
 ; EN: LocationName="Statue pass"
-LocationName="Statue pass"
+LocationName="Passagem da estátua"
 
 [Volume7]
 ; EN: LocationName="Statue pass"
-LocationName="Statue pass"
+LocationName="Passagem da estátua"
 
 [Volume8]
 ; EN: LocationName="Roman path way"
-LocationName="Roman path way"
+LocationName="Estrada romana"
 
 [Volume9]
 ; EN: LocationName="Subway ticket stand"
-LocationName="Subway ticket stand"
+LocationName="Bilheteria do metrô"
 
 [ZoneInfo0]
 ; EN: LocationName="Destroyed city"
-LocationName="Destroyed city"
+LocationName="Cidade destruída"
 
