@@ -8,15 +8,15 @@ Message="1..."
 
 [Action_DISPLAYMESSAGE12]
 ; EN: Message="The doors are now open!"
-Message="The doors are now open!"
+Message="As portas estão abertas!"
 
 [Action_DISPLAYMESSAGE4]
 ; EN: Message="The attackers have infiltrated the repair vessel!"
-Message="The attackers have infiltrated the repair vessel!"
+Message="Os atacantes infiltraram o veículo de reparo!"
 
 [Action_DISPLAYMESSAGE6]
 ; EN: Message="The attackers have reached the weapon trailer!"
-Message="The attackers have reached the weapon trailer!"
+Message="Os atacantes chegaram a carreta de armas!"
 
 [Action_DISPLAYMESSAGE7]
 ; EN: Message="5..."
@@ -32,83 +32,83 @@ Message="3..."
 
 [HoldObjective1]
 ; EN: DestructionMessage="The forward weapon cache has been stolen!"
-DestructionMessage="The forward weapon cache has been stolen!"
+DestructionMessage="O estoque de armas da frente foi roubado!"
 ; EN: ObjectiveDescription="Open the panel to advance closer."
-ObjectiveDescription="Open the panel to advance closer."
+ObjectiveDescription="Abra o painel para avançar mais perto."
 ; EN: Objective_Info_Attacker="Open the panel"
-Objective_Info_Attacker="Open the panel"
+Objective_Info_Attacker="Abra o painel"
 ; EN: Objective_Info_Defender="Defend the panel"
-Objective_Info_Defender="Defend the panel"
+Objective_Info_Defender="Defenda o painel"
 
 [HoldObjective2]
 ; EN: DestructionMessage="The boarding platform has been extended!"
-DestructionMessage="The boarding platform has been extended!"
+DestructionMessage="A plataforma de embarque foi estendida!"
 ; EN: ObjectiveDescription="Extend the boarding platform to continue your advance."
-ObjectiveDescription="Extend the boarding platform to continue your advance."
+ObjectiveDescription="Estenda a plataforma de embarque para continuar seu avanço."
 ; EN: Objective_Info_Attacker="Extend the boarding platform"
-Objective_Info_Attacker="Extend the boarding platform"
+Objective_Info_Attacker="Estenda a plataforma de embarque"
 ; EN: Objective_Info_Defender="Defend the boarding platform"
-Objective_Info_Defender="Defend the boarding platform"
+Objective_Info_Defender="Defenda a plataforma de embarque"
 
 [HoldObjective3]
 ; EN: DestructionMessage="The N.E.X.U.S. missiles have been secured!"
-DestructionMessage="The N.E.X.U.S. missiles have been secured!"
+DestructionMessage="Os misséis N.E.X.U.S. foram recuperados!"
 ; EN: ObjectiveDescription="Retrieve the N.E.X.U.S. missiles and your mission is complete!"
-ObjectiveDescription="Retrieve the N.E.X.U.S. missiles and your mission is complete!"
+ObjectiveDescription="Recupere os misséis N.E.X.U.S. e sua missão estará completa!"
 ; EN: Objective_Info_Attacker="Retrieve the N.E.X.U.S. missiles"
-Objective_Info_Attacker="Retrieve the N.E.X.U.S. missiles"
+Objective_Info_Attacker="Recupere os misséis N.E.X.U.S."
 ; EN: Objective_Info_Defender="Defend the N.E.X.U.S. missiles"
-Objective_Info_Defender="Defend the N.E.X.U.S. missiles"
+Objective_Info_Defender="Defenda os misséis N.E.X.U.S."
 
 [HoldObjective4]
 ; EN: DestructionMessage="Side doors have been opened!"
-DestructionMessage="Side doors have been opened!"
+DestructionMessage="Portas laterais foram abertas!"
 ; EN: ObjectiveDescription="Use the side door switch in order to proceed"
-ObjectiveDescription="Use the side door switch in order to proceed"
+ObjectiveDescription="Use a alavanca das portas laterais para prosseguir"
 ; EN: Objective_Info_Attacker="Open the side doors"
-Objective_Info_Attacker="Open the side doors"
+Objective_Info_Attacker="Abra as portas laterais"
 ; EN: Objective_Info_Defender="Defend the side door switch"
-Objective_Info_Defender="Defend the side door switch"
+Objective_Info_Defender="Defenda a alavanca das portas laterais"
 
 [HoldObjective5]
 ; EN: DestructionMessage="The explosives are in place!"
-DestructionMessage="The explosives are in place!"
+DestructionMessage="Os explosivos estão em posição!"
 ; EN: ObjectiveDescription="Place explosives on the rear door to gain access to the repair vessel."
-ObjectiveDescription="Place explosives on the rear door to gain access to the repair vessel."
+ObjectiveDescription="Coloque explosivos na porta traseira para obter acesso ao veículo de reparo."
 ; EN: Objective_Info_Attacker="Place explosives on the door"
-Objective_Info_Attacker="Place explosives on the door"
+Objective_Info_Attacker="Coloque explosivos na porta"
 ; EN: Objective_Info_Defender="Defend the door"
-Objective_Info_Defender="Defend the door"
+Objective_Info_Defender="Defenda a porta"
 
 [HoldObjective6]
 ; EN: DestructionMessage="Reinforcements are on the way!"
-DestructionMessage="Reinforcements are on the way!"
+DestructionMessage="Reforços estão a caminho!"
 ; EN: ObjectiveDescription="Open the rear door of the repair vessel to advance."
-ObjectiveDescription="Open the rear door of the repair vessel to advance."
+ObjectiveDescription="Abra a porta traseira do veículo de reparo para avançar."
 ; EN: Objective_Info_Attacker="Open rear door"
-Objective_Info_Attacker="Open rear door"
+Objective_Info_Attacker="Abra a porta traseira"
 ; EN: Objective_Info_Defender="Defend rear door"
-Objective_Info_Defender="Defend rear door"
+Objective_Info_Defender="Defenda a porta traseira"
 
 [InfoPod0]
 ; EN: POD_Message="! ! ! S T A N D    B A C K ! ! !"
-POD_Message="! ! ! S T A N D    B A C K ! ! !"
+POD_Message="! ! ! A F A S T E - S E ! ! !"
 
 [InfoPod19]
 ; EN: POD_Message="DROP DOWN HERE"
-POD_Message="DROP DOWN HERE"
+POD_Message="DESÇA AQUI"
 
 [InfoPod20]
 ; EN: POD_Message="DROP DOWN HERE"
-POD_Message="DROP DOWN HERE"
+POD_Message="DESÇA AQUI"
 
 [InfoPod21]
 ; EN: POD_Message="DROP DOWN HERE"
-POD_Message="DROP DOWN HERE"
+POD_Message="DESÇA AQUI"
 
 [InfoPod30]
 ; EN: POD_Message="! ! ! S T A N D    B A C K ! ! !"
-POD_Message="! ! ! S T A N D    B A C K ! ! !"
+POD_Message="! ! ! A F A S T E - S E ! ! !"
 
 [LevelInfo0]
 ; EN: Title="Convoy"
@@ -122,115 +122,115 @@ Title="Convoy"
 ; EN: Title="Convoy"
 Title="Convoy"
 ; EN: Description="This scenario is a recreation of the recovery of the N.E.X.U.S. prototype missiles by the NEG military, after they were stolen by the Hellions. NEG forces pinpointed the location of the cache due to a hidden homing device on these devastating weapons of mass destruction. The exact location of the missiles could only be pinpointed during the short period when they were being transferred from one location to another above ground on Taron, and the military had no choice but to strike at this time."
-Description="This scenario is a recreation of the recovery of the N.E.X.U.S. prototype missiles by the NEG military, after they were stolen by the Hellions. NEG forces pinpointed the location of the cache due to a hidden homing device on these devastating weapons of mass destruction. The exact location of the missiles could only be pinpointed during the short period when they were being transferred from one location to another above ground on Taron, and the military had no choice but to strike at this time."
+Description="Este cenário é uma recriação da recuperação dos mísseis protótipos N.E.X.U.S. pelo exército da NEG, após terem sido roubados pelos Hellions. As forças NEG identificaram a localização do cache devido a um rastreador oculto nestas armas de destruição em massa devastadoras. A localização exata dos mísseis só podia ser encontrada durante o curto período em que estavam sendo transferidos de um local para outro acima do solo em Taron, e o exército não tinha escolha senão atacar neste momento."
 
 [SceneSubtitles0]
 ; EN: SubTitles=("This scenario is a recreation of the recovery of the N.E.X.U.S. prototype missiles by the NEG military, after they were stolen by the Hellions.","NEG forces pinpointed the location of the cache due to a hidden homing device on these devastating weapons of mass destruction.","The exact location of the missiles could only be pinpointed during the short period when they were being transferred from one location to another above ground on Taron, and the military had no choice but to strike at this time.","The attackers must first make their way to the Hellions' boarding platform, manipulate the controls, and extend the platform to allow the advance to continue.",,"At this point, it may be a good idea for the attackers to remove this control panel and convert the trailer circuitry to work for them instead of the Hellions. It will allow for a faster advance and an upgrade in weaponry.",,"The attackers must cross the boarding platform, reach the rear door, and plant explosives on the door to gain access to the inside of the Hellion repair vessel.",,"In order to make a quicker advance, open the rear doors of the Repair Vessel. This will allow the attackers to start much closer to the next objective.",,"One word of caution. There is a gasoline tanker within the repair vessel, watch your fire or it may explode, making progress far more difficult.",,"The attackers need to flip this switch in order to be able to proceed any further. This will allow them to control the side doors to proceed to the final objective.",,"The attackers must make it to the weapon trailer. Once inside, they must hold this switch to retrieve the N.E.X.U.S. missiles.")
-SubTitles=("This scenario is a recreation of the recovery of the N.E.X.U.S. prototype missiles by the NEG military, after they were stolen by the Hellions.","NEG forces pinpointed the location of the cache due to a hidden homing device on these devastating weapons of mass destruction.","The exact location of the missiles could only be pinpointed during the short period when they were being transferred from one location to another above ground on Taron, and the military had no choice but to strike at this time.","The attackers must first make their way to the Hellions' boarding platform, manipulate the controls, and extend the platform to allow the advance to continue.",,"At this point, it may be a good idea for the attackers to remove this control panel and convert the trailer circuitry to work for them instead of the Hellions. It will allow for a faster advance and an upgrade in weaponry.",,"The attackers must cross the boarding platform, reach the rear door, and plant explosives on the door to gain access to the inside of the Hellion repair vessel.",,"In order to make a quicker advance, open the rear doors of the Repair Vessel. This will allow the attackers to start much closer to the next objective.",,"One word of caution. There is a gasoline tanker within the repair vessel, watch your fire or it may explode, making progress far more difficult.",,"The attackers need to flip this switch in order to be able to proceed any further. This will allow them to control the side doors to proceed to the final objective.",,"The attackers must make it to the weapon trailer. Once inside, they must hold this switch to retrieve the N.E.X.U.S. missiles.")
+SubTitles=("Este cenário é uma recriação da recuperação dos mísseis protótipos N.E.X.U.S. pelo exército da NEG, após terem sido roubados pelos Hellions.","As forças NEG identificaram a localização do cache devido a um rastreador oculto nestas armas de destruição em massa devastadoras.","A localização exata dos mísseis só podia ser encontrada durante o curto período em que estavam sendo transferidos de um local para outro acima do solo em Taron, e o exército não tinha escolha senão atacar neste momento.","Os atacantes devem primeiro se deslocar para a plataforma de embarque dos Hellions, manipular os controles e estender a plataforma para permitir que a avanço continue.",,"Neste ponto, pode ser uma boa ideia para os atacantes remover este painel de controle e converter o circuito da carreta para funcionar a seu favor em vez dos Hellions. Isso permitirá um avanço mais rápido e uma melhoria na armamento.",,"Os atacantes devem atravessar a plataforma de embarque, alcançar a porta traseira e plantar explosivos na porta para obter acesso ao interior do veículo de reparo dos Hellions.",,"Para fazer um avanço mais rápido, abra as portas traseiras do Veículo de Reparo. Isso permitirá que os atacantes comecem muito mais próximos do próximo objetivo.",,"Que sirva de alerta. Há um tanque de gasolina dentro do veículo de reparo, cuidado com os tiros ou ele pode explodir, tornando o progresso muito mais difícil.",,"Os atacantes precisam ativar este interruptor para poder continuar. Isso permitirá que eles controlem as portas laterais para prosseguir até o objetivo final.",,"Os atacantes devem chegar à carreta de armamento. Uma vez dentro, devem segurar este interruptor para recuperar os mísseis N.E.X.U.S.")
 
 [Trigger_ASMessageTrigger0]
 ; EN: Message="Air strike inbound! Seek shelter immediately!"
-Message="Air strike inbound! Seek shelter immediately!"
+Message="Ataque aéreo chegando! Procure abrigo imediatamente!"
 
 [TriggeredObjective0]
 ; EN: DestructionMessage="The N.E.X.U.S. trailer has been opened!"
-DestructionMessage="The N.E.X.U.S. trailer has been opened!"
+DestructionMessage="A carreta do N.E.X.U.S. foi aberta!"
 ; EN: ObjectiveDescription="Reach the N.E.X.U.S. missile trailer and open it"
-ObjectiveDescription="Reach the N.E.X.U.S. missile trailer and open it"
+ObjectiveDescription="Se aproxime da carreta do N.E.X.U.S. e abra-a"
 ; EN: Objective_Info_Attacker="Reach the N.E.X.U.S. missile trailer"
-Objective_Info_Attacker="Reach the N.E.X.U.S. missile trailer"
+Objective_Info_Attacker="Se aproxime da carreta do N.E.X.U.S."
 ; EN: Objective_Info_Defender="Defend the N.E.X.U.S. missile trailer"
-Objective_Info_Defender="Defend the N.E.X.U.S. missile trailer"
+Objective_Info_Defender="Defenda a carreta do N.E.X.U.S."
 
 [Volume1]
 ; EN: LocationName="Attacker vehicle"
-LocationName="Attacker vehicle"
+LocationName="Veículo do atacante"
 
 [Volume12]
 ; EN: LocationName="Rear sniper tower"
-LocationName="Rear sniper tower"
+LocationName="Torre de franco-atirador traseira"
 
 [Volume13]
 ; EN: LocationName="Rear sniper tower"
-LocationName="Rear sniper tower"
+LocationName="Torre de franco-atirador traseira"
 
 [Volume14]
 ; EN: LocationName="Minigun platform"
-LocationName="Minigun platform"
+LocationName="Plataforma da metralhadora"
 
 [Volume15]
 ; EN: LocationName="Minigun platform"
-LocationName="Minigun platform"
+LocationName="Plataforma da metralhadora"
 
 [Volume16]
 ; EN: LocationName="Forward sniping tower"
-LocationName="Forward sniping tower"
+LocationName="Torre de franco-atirador da frente"
 
 [Volume17]
 ; EN: LocationName="Forward sniping tower"
-LocationName="Forward sniping tower"
+LocationName="Torre de franco-atirador da frente"
 
 [Volume2]
 ; EN: LocationName="Cargo trailer"
-LocationName="Cargo trailer"
+LocationName="Carreta de carga"
 
 [Volume3]
 ; EN: LocationName="Boarding platform vehicle"
-LocationName="Boarding platform vehicle"
+LocationName="Veículo da plataforma de embarque"
 
 [Volume4]
 ; EN: LocationName="Forward weapon cache"
-LocationName="Forward weapon cache"
+LocationName="Estoque de armas da frente"
 
 [Volume5]
 ; EN: LocationName="Pipe trailer"
-LocationName="Pipe trailer"
+LocationName="Carreta de tubos"
 
 [Volume6]
 ; EN: LocationName="Weapon trailer vehicle"
-LocationName="Weapon trailer vehicle"
+LocationName="Veículo da carreta de armas"
 
 [Volume7]
 ; EN: LocationName="Weapon trailer roof"
-LocationName="Weapon trailer roof"
+LocationName="Teto da carreta de armas"
 
 [Volume8]
 ; EN: LocationName="Boarding platform"
-LocationName="Boarding platform"
+LocationName="Plataforma de embarque"
 
 [Volume9]
 ; EN: LocationName="Boarding platform"
-LocationName="Boarding platform"
+LocationName="Plataforma de embarque"
 
 [ZoneInfo1]
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de Fora"
 
 [ZoneInfo2]
 ; EN: LocationName="Repair vessel bridge"
-LocationName="Repair vessel bridge"
+LocationName="Ponte do veículo de reparo"
 
 [ZoneInfo3]
 ; EN: LocationName="Repair vessel upper deck"
-LocationName="Repair vessel upper deck"
+LocationName="Convés superior do veículo de reparo"
 
 [ZoneInfo4]
 ; EN: LocationName="Repair vessel upper deck"
-LocationName="Repair vessel upper deck"
+LocationName="Convés superior do veículo de reparo"
 
 [ZoneInfo6]
 ; EN: LocationName="Door"
-LocationName="Door"
+LocationName="Porta"
 
 [ZoneInfo7]
 ; EN: LocationName="Repair vessel"
-LocationName="Repair vessel"
+LocationName="Veículo de reparo"
 
 [ZoneInfo8]
 ; EN: LocationName="Weapon trailer inside"
-LocationName="Weapon trailer inside"
+LocationName="Interior da carreta de armas"
 
 [ZoneInfo9]
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de Fora"
 
