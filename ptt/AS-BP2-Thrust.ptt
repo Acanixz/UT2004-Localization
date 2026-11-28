@@ -1,10 +1,10 @@
 ﻿[ASCriticalObjectiveVolume0]
 ; EN: LocationName="Guidance Rocket Switch"
-LocationName="Guidance Rocket Switch"
+LocationName="Alavanca do Foguete de Guiamento"
 
 [ASCriticalObjectiveVolume1]
 ; EN: LocationName="Pressure Tanks"
-LocationName="Pressure Tanks"
+LocationName="Tanques de Pressão"
 
 [Action_DISPLAYMESSAGE0]
 ; EN: Message="5..."
@@ -28,101 +28,101 @@ Message="1..."
 
 [Action_DISPLAYMESSAGE6]
 ; EN: Message="Pressure tanks destroyed!"
-Message="Pressure tanks destroyed!"
+Message="Tanques de pressão destruidos!"
 
 [DestroyableObjective_SM0]
 ; EN: ObjectiveName="SAM Launcher 1"
-ObjectiveName="SAM Launcher 1"
+ObjectiveName="Lançador Superfície-Ar 1"
 ; EN: DestructionMessage="SAM Launcher 1 Destroyed!"
-DestructionMessage="SAM Launcher 1 Destroyed!"
+DestructionMessage="Lançador Superfície-Ar 1 Destruido!"
 ; EN: ObjectiveDescription="Destroy the SAM launcher to allow the dropship to land."
-ObjectiveDescription="Destroy the SAM launcher to allow the dropship to land."
+ObjectiveDescription="Destrua o lançador Superfície-Ar para permitir que a dropship pouse."
 ; EN: Objective_Info_Attacker="Destroy SAM Launcher 1"
-Objective_Info_Attacker="Destroy SAM Launcher 1"
+Objective_Info_Attacker="Destrua o Lançador Superfície-Ar 1"
 ; EN: Objective_Info_Defender="Protect SAM Launcher 1"
-Objective_Info_Defender="Protect SAM Launcher 1"
+Objective_Info_Defender="Proteja o Lançador Superfície-Ar 1"
 
 [DestroyableObjective_SM1]
 ; EN: ObjectiveName="SAM Launcher 2"
-ObjectiveName="SAM Launcher 2"
+ObjectiveName="Lançador Superfície-Ar 2"
 ; EN: DestructionMessage="SAM Launcher 2 Destroyed!"
-DestructionMessage="SAM Launcher 2 Destroyed!"
+DestructionMessage="Lançador Superfície-Ar 2 Destruido!"
 ; EN: ObjectiveDescription="Destroy SAM Launcher to allow the dropship to land."
-ObjectiveDescription="Destroy SAM Launcher to allow the dropship to land."
+ObjectiveDescription="Destrua o lançador Superfície-Ar para permitir que a dropship pouse."
 ; EN: Objective_Info_Attacker="Destroy SAM Launcher 2"
-Objective_Info_Attacker="Destroy SAM Launcher 2"
+Objective_Info_Attacker="Destrua o Lançador Superfície-Ar 2"
 ; EN: Objective_Info_Defender="Protect SAM Launcher 2"
-Objective_Info_Defender="Protect SAM Launcher 2"
+Objective_Info_Defender="Proteja o Lançador Superfície-Ar 2"
 
 [HoldObjective0]
 ; EN: ObjectiveName="Main Rocket Launch Switch"
-ObjectiveName="Main Rocket Launch Switch"
+ObjectiveName="Chave de Lançamento do Foguete Principal"
 ; EN: DestructionMessage="Rocket Launched!"
-DestructionMessage="Rocket Launched!"
+DestructionMessage="Foguete Lançado!"
 ; EN: ObjectiveDescription="Launch the Main Rocket."
-ObjectiveDescription="Launch the Main Rocket."
+ObjectiveDescription="Lance o Foguete Principal."
 ; EN: Objective_Info_Attacker="Launch the Main Rocket"
-Objective_Info_Attacker="Launch the Main Rocket"
+Objective_Info_Attacker="Lance o Foguete Principal"
 ; EN: Objective_Info_Defender="Defend the Main Rocket Switch"
-Objective_Info_Defender="Defend the Main Rocket Switch"
+Objective_Info_Defender="Defenda a Chave de Lançamento do Foguete Principal"
 
 [HoldObjective1]
 ; EN: ObjectiveName="Guidance Rocket"
-ObjectiveName="Guidance Rocket"
+ObjectiveName="Foguete de Guiamento"
 ; EN: DestructionMessage="Guidance Rocket Launched!"
-DestructionMessage="Guidance Rocket Launched!"
+DestructionMessage="Foguete de Guiamento Lançado!"
 ; EN: ObjectiveDescription="Launch the Guidance Rocket, it is required for a successful launch of the main rocket."
-ObjectiveDescription="Launch the Guidance Rocket, it is required for a successful launch of the main rocket."
+ObjectiveDescription="Lance o Foguete de Guiamento, ele é necessário para um lançamento bem-sucedido do foguete principal."
 ; EN: Objective_Info_Attacker="Launch the Guidance Rocket"
-Objective_Info_Attacker="Launch the Guidance Rocket"
+Objective_Info_Attacker="Lance o Foguete de Guiamento"
 ; EN: Objective_Info_Defender="Defend the Guidance Rocket"
-Objective_Info_Defender="Defend the Guidance Rocket"
+Objective_Info_Defender="Defenda o Foguete de Guiamento"
 
 [HoldObjective5]
 ; EN: ObjectiveName="DockObjective"
 ObjectiveName="DockObjective"
 ; EN: DestructionMessage="The explosives are in place!"
-DestructionMessage="The explosives are in place!"
+DestructionMessage="Explosivos em posição!"
 ; EN: ObjectiveDescription="Place explosives on the pressure tanks to reduce hydraulic pressure and open the security door."
-ObjectiveDescription="Place explosives on the pressure tanks to reduce hydraulic pressure and open the security door."
+ObjectiveDescription="Coloque explosivos nos tanques de pressão para reduzir a pressão hidráulica e abrir a porta de segurança."
 ; EN: Objective_Info_Attacker="Place explosives on the pressure tanks"
-Objective_Info_Attacker="Place explosives on the pressure tanks"
+Objective_Info_Attacker="Coloque explosivos nos tanques de pressão"
 ; EN: Objective_Info_Defender="Defend the pressure tanks"
-Objective_Info_Defender="Defend the pressure tanks"
+Objective_Info_Defender="Defenda os tanques de pressão"
 
 [LevelInfo0]
 ; EN: Title="Thrust"
 Title="Thrust"
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de Fora"
 
 [LevelSummary]
 ; EN: Title="Thrust"
 Title="Thrust"
 ; EN: Description="A recreation of the infamous destruction of the Saturn IX PCNR rocket where a crack team of anti-N.E.G. rebels stormed the launch facility and scuttled the rocket by launching it unguided and half-fueled."
-Description="A recreation of the infamous destruction of the Saturn IX PCNR rocket where a crack team of anti-N.E.G. rebels stormed the launch facility and scuttled the rocket by launching it unguided and half-fueled."
+Description="Uma recreação da destruição infame do foguete Saturn IX PCNR onde uma equipe de rebeldes anti-G.N.T. invadiu a instalação de lançamento e arruinou o foguete lançando-o sem orientação e com metade do combustível."
 
 [SceneSubtitles0]
 ; EN: SubTitles=("This scenario recreates the premature launching of the half-fueled Saturn IX rocket by anti-N.E.G. rebels.","First, your team must toggle the switch on the roof of this small building to launch the Guidance Rocket, which serves as a necessary navigational beacon for the Main Rocket.","If you wish, you may choose to secure the auxiliary landing pad by destroying two these SAM launchers. If the SAM site is destroyed, your team then may spawn at the landing pad, and an airstrike will drastically weaken the enemy defenses at your next objective.","Place and detonate explosives on the hydraulic pressure tanks. This will open all base doors, and allow access to the facility's main control room.","Finally, you will need to activate the launch switch inside Mission Control before final fueling is complete.  This will scuttle the Main Rocket into an improper launch orbit.")
-SubTitles=("This scenario recreates the premature launching of the half-fueled Saturn IX rocket by anti-N.E.G. rebels.","First, your team must toggle the switch on the roof of this small building to launch the Guidance Rocket, which serves as a necessary navigational beacon for the Main Rocket.","If you wish, you may choose to secure the auxiliary landing pad by destroying two these SAM launchers. If the SAM site is destroyed, your team then may spawn at the landing pad, and an airstrike will drastically weaken the enemy defenses at your next objective.","Place and detonate explosives on the hydraulic pressure tanks. This will open all base doors, and allow access to the facility's main control room.","Finally, you will need to activate the launch switch inside Mission Control before final fueling is complete.  This will scuttle the Main Rocket into an improper launch orbit.")
+SubTitles=("Este cenário recria o lançamento prematura do foguete Saturn IX pelos rebeldes anti-G.N.T.","Primeiro, a sua equipe deve puxar a alavanca no telhado deste prédio pequeno para lançar o Foguete de Orientação, que serve como um guia de navegação para o Foguete Principal.","Se desejar, você pode escolher proteger a pista de pouso auxiliar destruindo esses dois lançadores Superfície-Ar. Se a area for destruida, sua equipe poderá nascer na plataforma de pouso, e um ataque aéreo enfraquecerá drásticamente as defesas inimigas na sua próxima meta.","Posicione e detone explosivos nos tanques de pressão hidráulica. Isso abrirá todas as portas da base e permitirá acesso à sala de controle principal da instalação.","Finalmente, você precisará ativar a chave de lançamento dentro do Controle de Missão antes que o abastecimento final esteja completo. Isso fará com que o Foguete Principal seja lançado em uma órbita de lançamento inadequada.")
 
 [Volume0]
 ; EN: LocationName="SAM Platform"
-LocationName="SAM Platform"
+LocationName="Plataforma Superfície-Ar"
 
 [ZoneInfo0]
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de Fora"
 
 [ZoneInfo1]
 ; EN: LocationName="Guidance Rocket Building"
-LocationName="Guidance Rocket Building"
+LocationName="Prédio do Foguete de Guiamento"
 
 [ZoneInfo2]
 ; EN: LocationName="Defender Spawn in Rocker Building"
-LocationName="Defender Spawn in Rocker Building"
+LocationName="Spawn do Defensor no Prédio do Foguete"
 
 [ZoneInfo3]
 ; EN: LocationName="Rocket Control Room"
-LocationName="Rocket Control Room"
+LocationName="Sala de Controle do Foguete"
 
