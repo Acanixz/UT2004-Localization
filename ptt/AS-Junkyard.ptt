@@ -1,104 +1,104 @@
 ﻿[ASOBJ_EnergyCore_Delivery0]
 ; EN: DestructionMessage="Vehicle has been repaired!"
-DestructionMessage="Vehicle has been repaired!"
+DestructionMessage="O veículo foi reparado!"
 ; EN: ObjectiveDescription="Deliver the Power Core to repair the vehicle."
-ObjectiveDescription="Deliver the Power Core to repair the vehicle."
+ObjectiveDescription="Entregue o Núcleo de Energia para reparar o veículo."
 ; EN: Objective_Info_Attacker="Return the Core to the vehicle"
-Objective_Info_Attacker="Return the Core to the vehicle"
+Objective_Info_Attacker="Retorne o Núcleo para o veículo"
 ; EN: Objective_Info_Defender="Prevent the Attackers from returning the Core"
-Objective_Info_Defender="Prevent the Attackers from returning the Core"
+Objective_Info_Defender="Impeça os Atacantes de retornarem com o Núcleo"
 
 [ASOBJ_EnergyCore_Spawn0]
 ; EN: ObjectiveDescription="You need to pick up the Energy Core and return it to your vehicle in order to repair it."
-ObjectiveDescription="You need to pick up the Energy Core and return it to your vehicle in order to repair it."
+ObjectiveDescription="Você precisa pegar o Núcleo de Energia e devolvê-lo ao seu veículo para repará-lo."
 ; EN: Objective_Info_Attacker="Find the Energy Core"
-Objective_Info_Attacker="Find the Energy Core"
+Objective_Info_Attacker="Encontre o Núcleo de Energia"
 ; EN: Objective_Info_Defender="Protect the Energy Core"
-Objective_Info_Defender="Protect the Energy Core"
+Objective_Info_Defender="Proteja o Núcleo de Energia"
 
 [HoldObjective0]
 ; EN: DestructionMessage="Checkpoint gate opened!"
-DestructionMessage="Checkpoint gate opened!"
+DestructionMessage="Portão do Ponto de controle aberto!"
 ; EN: ObjectiveDescription="Stand at the switch to open the gate."
-ObjectiveDescription="Stand at the switch to open the gate."
+ObjectiveDescription="Se aproxime da alavanca para abrir o portão."
 ; EN: Objective_Info_Attacker="Open the checkpoint gate"
-Objective_Info_Attacker="Open the checkpoint gate"
+Objective_Info_Attacker="Abra o portão do ponto de controle"
 ; EN: Objective_Info_Defender="Protect the checkpoint switch."
-Objective_Info_Defender="Protect the checkpoint switch."
+Objective_Info_Defender="Proteja a alavanca do ponto de controle."
 
 [HoldObjective1]
 ; EN: DestructionMessage="Drawbridge is down!"
-DestructionMessage="Drawbridge is down!"
+DestructionMessage="Ponte móvel abaixada!"
 ; EN: ObjectiveDescription="Stand at the switch to lower the bridge."
-ObjectiveDescription="Stand at the switch to lower the bridge."
+ObjectiveDescription="Se aproxime da alavanca para abaixar a ponte."
 ; EN: Objective_Info_Attacker="Lower the bridge"
-Objective_Info_Attacker="Lower the bridge"
+Objective_Info_Attacker="Abaixe a ponte"
 ; EN: Objective_Info_Defender="Defend the bridge switch"
-Objective_Info_Defender="Defend the bridge switch"
+Objective_Info_Defender="Defenda a alavanca da ponte"
 
 [LevelInfo0]
 ; EN: Title="Junkyard Escape"
-Title="Junkyard Escape"
+Title="Fuga do Ferro-velho"
 
 [LevelSummary]
 ; EN: Title="Junkyard Escape"
-Title="Junkyard Escape"
+Title="Fuga do Ferro-velho"
 ; EN: Description="This scenario is based on an infamous episode of a popular Holovision program. In the original episode, two teams of mechanics were competing to make their vehicle operational and escape the junkyard. The unexpected twist occurred when the losing team pulled out some makeshift weapons and pounded the other team into oblivion before they could make their escape. Since there was no explicit rule forbidding violence in the competition, they were declared the winners, and a new Tournament classic was born."
-Description="This scenario is based on an infamous episode of a popular Holovision program. In the original episode, two teams of mechanics were competing to make their vehicle operational and escape the junkyard. The unexpected twist occurred when the losing team pulled out some makeshift weapons and pounded the other team into oblivion before they could make their escape. Since there was no explicit rule forbidding violence in the competition, they were declared the winners, and a new Tournament classic was born."
+Description="Este cenário é baseado em um episódio imoral de um programa popular de Holovision. No episódio original, duas equipes de mecânicos estavam competindo para consertarem seus veículos e escaparem do ferro-velho. A reviravolta inesperada ocorreu quando a equipe perdedora sacou algumas armas improvisadas e espancou a outra equipe até a aniquilação antes que pudessem escapar. Como não havia uma regra explícita proibindo violência na competição, eles foram declarados os vencedores, e um novo clássico do torneio nasceu."
 
 [ProximityObjective0]
 ; EN: DestructionMessage="Attackers escaped from the Junkyard!"
-DestructionMessage="Attackers escaped from the Junkyard!"
+DestructionMessage="Os atacantes fugiram do Ferro-velho!"
 ; EN: ObjectiveDescription="Escape from the Junkyard."
-ObjectiveDescription="Escape from the Junkyard."
+ObjectiveDescription="Escape do Ferro-velho."
 ; EN: Objective_Info_Attacker="Proceed to the main gates"
-Objective_Info_Attacker="Proceed to the main gates"
+Objective_Info_Attacker="Prossiga para os portões principais"
 ; EN: Objective_Info_Defender="Protect the main gates"
-Objective_Info_Defender="Protect the main gates"
+Objective_Info_Defender="Proteja os portões principais"
 
 [ProximityObjective2]
 ; EN: DestructionMessage="Bridge has been crossed!"
-DestructionMessage="Bridge has been crossed!"
+DestructionMessage="A ponte foi atravessada!"
 ; EN: ObjectiveDescription="Cross the bridge to progress."
-ObjectiveDescription="Cross the bridge to progress."
+ObjectiveDescription="Atravesse a ponte para progredir."
 ; EN: Objective_Info_Attacker="Cross the bridge"
-Objective_Info_Attacker="Cross the bridge"
+Objective_Info_Attacker="Atravesse a ponte"
 ; EN: Objective_Info_Defender="Defend the bridge"
-Objective_Info_Defender="Defend the bridge"
+Objective_Info_Defender="Defenda a ponte"
 
 [ProximityObjective3]
 ; EN: DestructionMessage="Checkpoint secured!"
-DestructionMessage="Checkpoint secured!"
+DestructionMessage="Ponto de controle garantido!"
 ; EN: ObjectiveDescription="Secure the checkpoint to progress."
-ObjectiveDescription="Secure the checkpoint to progress."
+ObjectiveDescription="Passe pelo ponto de controle para progredir."
 ; EN: Objective_Info_Attacker="Secure the checkpoint"
-Objective_Info_Attacker="Secure the checkpoint"
+Objective_Info_Attacker="Passe pelo ponto de controle"
 ; EN: Objective_Info_Defender="Protect the checkpoint"
-Objective_Info_Defender="Protect the checkpoint"
+Objective_Info_Defender="Proteja o ponto de controle"
 
 [SceneSubtitles0]
 ; EN: SubTitles=("This scenario is based on an infamous episode of a popular Holovision program.","In the original episode, two teams of mechanics were competing to make their vehicle operational and escape the junkyard.","The unexpected twist occurred when the losing team pulled out some makeshift weapons and pounded the other team into oblivion before they could make their escape.","Since there was no explicit rule forbidding violence in the competition, they were declared the winners, and a new Tournament classic was born.","You must find and return the vehicle energy core which is in the interior of the junkyard, and return it to your vehicle.","Once your vehicle is operational, you must drive it through the junkyard and out through the main gate.","To cross the drawbridge, you must lower it by pressing this lever.","Once the bridge is crossed, you must now reach the check point.","You can do so, by following this path and opening the gates to the checkpoint.","It is also possible to use this magnet. While being a much shorter path, it is more risky and exposed.","Once the checkpoint is reached, make your way to the main gate in order to escape.")
-SubTitles=("This scenario is based on an infamous episode of a popular Holovision program.","In the original episode, two teams of mechanics were competing to make their vehicle operational and escape the junkyard.","The unexpected twist occurred when the losing team pulled out some makeshift weapons and pounded the other team into oblivion before they could make their escape.","Since there was no explicit rule forbidding violence in the competition, they were declared the winners, and a new Tournament classic was born.","You must find and return the vehicle energy core which is in the interior of the junkyard, and return it to your vehicle.","Once your vehicle is operational, you must drive it through the junkyard and out through the main gate.","To cross the drawbridge, you must lower it by pressing this lever.","Once the bridge is crossed, you must now reach the check point.","You can do so, by following this path and opening the gates to the checkpoint.","It is also possible to use this magnet. While being a much shorter path, it is more risky and exposed.","Once the checkpoint is reached, make your way to the main gate in order to escape.")
+SubTitles=("Este cenário é baseado em um episódio imoral de um programa popular de Holovision.","No episódio original, duas equipes de mecânicos estavam competindo para consertarem seus veículos e escaparem do ferro-velho.","A reviravolta inesperada ocorreu quando a equipe perdedora sacou algumas armas improvisadas e espancou a outra equipe até a aniquilação antes que pudessem escapar.","Como não havia uma regra explícita proibindo violência na competição, eles foram declarados os vencedores, e um novo clássico do torneio nasceu.","Você deve encontrar e devolver o núcleo de energia do veículo que está no interior do ferro-velho, e devolvê-lo ao seu veículo.","Assim que seu veículo estiver funcional, você deve dirigir através do ferro-velho e sair através do portão principal.","Para atravessar a ponte levantável, você deve abaixá-la puxando esta alavanca.","Assim que a ponte for atravessada, você deve agora alcançar o ponto de controle.","Você pode fazer isso seguindo este caminho e abrindo as portas para o ponto de controle.","Também é possível usar este imã. Embora seja um caminho muito mais curto, ele é mais arriscado e exposto.","Assim que o ponto de controle for alcançado, dirija-se ao portão principal para escapar.")
 
 [Volume10]
 ; EN: LocationName="Magnet hill"
-LocationName="Magnet hill"
+LocationName="Colina Magnética"
 
 [Volume11]
 ; EN: LocationName="Magnet shortcut"
-LocationName="Magnet shortcut"
+LocationName="Atalho magnético"
 
 [Volume12]
 ; EN: LocationName="Pipe stack"
-LocationName="Pipe stack"
+LocationName="Pilha de tubos"
 
 [Volume13]
 ; EN: LocationName="Junk tunnel"
-LocationName="Junk tunnel"
+LocationName="Túnel do lixo"
 
 [Volume14]
 ; EN: LocationName="Car crusher"
-LocationName="Car crusher"
+LocationName="Triturador de carros"
 
 [Volume15]
 ; EN: LocationName="Drive-In"
@@ -106,41 +106,41 @@ LocationName="Drive-In"
 
 [Volume16]
 ; EN: LocationName="Checkpoint"
-LocationName="Checkpoint"
+LocationName="Ponto de controle"
 
 [Volume17]
 ; EN: LocationName="Bathing"
-LocationName="Bathing"
+LocationName="Lavagem"
 
 [Volume18]
 ; EN: LocationName="Communication tower"
-LocationName="Communication tower"
+LocationName="Torre de comunicação"
 
 [Volume19]
 ; EN: LocationName="Main gate"
-LocationName="Main gate"
+LocationName="Portão principal"
 
 [Volume4]
 ; EN: LocationName="Core tower"
-LocationName="Core tower"
+LocationName="Torre do núcleo"
 
 [Volume5]
 ; EN: LocationName="Defense hill"
-LocationName="Defense hill"
+LocationName="Colina de defesa"
 
 [Volume7]
 ; EN: LocationName="Bridge"
-LocationName="Bridge"
+LocationName="Ponte"
 
 [Volume8]
 ; EN: LocationName="Garage"
-LocationName="Garage"
+LocationName="Garagem"
 
 [Volume9]
 ; EN: LocationName="Fire pit"
-LocationName="Fire pit"
+LocationName="Poço de fogo"
 
 [ZoneInfo1]
 ; EN: LocationName="Junkyard"
-LocationName="Junkyard"
+LocationName="Ferro-velho"
 
