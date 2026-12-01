@@ -20,125 +20,125 @@ Message="1..."
 
 [Counter0]
 ; EN: CompleteMessage="Core Vents opened!"
-CompleteMessage="Core Vents opened!"
+CompleteMessage="Ventilações do Reator abertas!"
 
 [Counter2]
 ; EN: CompleteMessage="Energy Shield deactivated!!!"
-CompleteMessage="Energy Shield deactivated!!!"
+CompleteMessage="Escudo de Energia desativado!!!"
 
 [Counter3]
 ; EN: CompleteMessage="Doors and lower force field deactivated"
-CompleteMessage="Doors and lower force field deactivated"
+CompleteMessage="Portas e campo de força interior desativados"
 
 [Counter4]
 ; EN: CompleteMessage="Core conductors destroyed!!!"
-CompleteMessage="Core conductors destroyed!!!"
+CompleteMessage="Condutores do reator destruídos!!!"
 
 [Counter5]
 ; EN: CompleteMessage="Loading bay force field deactivated!"
-CompleteMessage="Loading bay force field deactivated!"
+CompleteMessage="Campo de força da área de pouso desativada!"
 
 [Counter6]
 ; EN: CompleteMessage="Top force fields deactivated!"
-CompleteMessage="Top force fields deactivated!"
+CompleteMessage="Campos de força superiores desativados!"
 
 [DestroyVehicleObjective0]
 ; EN: ObjectiveName="Sentinels turrets"
-ObjectiveName="Sentinels turrets"
+ObjectiveName="Torretas sentinelas"
 ; EN: DestructionMessage="Sentinel destroyed!"
-DestructionMessage="Sentinel destroyed!"
+DestructionMessage="Sentinela destruída!"
 ; EN: ObjectiveDescription="Destroy sentinel turrets"
-ObjectiveDescription="Destroy sentinel turrets"
+ObjectiveDescription="Destrua as torretas sentinelas"
 ; EN: Objective_Info_Attacker="Destroy sentinel"
-Objective_Info_Attacker="Destroy sentinel"
+Objective_Info_Attacker="Destrua a sentinela"
 ; EN: Objective_Info_Defender="Defend sentinel"
-Objective_Info_Defender="Defend sentinel"
+Objective_Info_Defender="Defenda a sentinela"
 
 [DestroyVehicleObjective1]
 ; EN: ObjectiveName="Sentinels turrets"
-ObjectiveName="Sentinels turrets"
+ObjectiveName="Torretas sentinelas"
 ; EN: DestructionMessage="Sentinel destroyed!"
-DestructionMessage="Sentinel destroyed!"
+DestructionMessage="Sentinela destruída!"
 ; EN: LocationPrefix="lowerhull"
 LocationPrefix="lowerhull"
 ; EN: ObjectiveDescription="Destroy sentinel turrets"
-ObjectiveDescription="Destroy sentinel turrets"
+ObjectiveDescription="Destrua as torretas sentinelas"
 ; EN: Objective_Info_Attacker="Destroy sentinel"
-Objective_Info_Attacker="Destroy sentinel"
+Objective_Info_Attacker="Destrua a sentinela"
 ; EN: Objective_Info_Defender="Defend sentinel"
-Objective_Info_Defender="Defend sentinel"
+Objective_Info_Defender="Defenda a sentinela"
 
 [DestroyVehicleObjective2]
 ; EN: ObjectiveName="Sentinels turrets"
-ObjectiveName="Sentinels turrets"
+ObjectiveName="Torretas sentinelas"
 ; EN: DestructionMessage="Sentinel destroyed!"
-DestructionMessage="Sentinel destroyed!"
+DestructionMessage="Sentinela destruída!"
 ; EN: ObjectiveDescription="Destroy sentinel turrets"
-ObjectiveDescription="Destroy sentinel turrets"
+ObjectiveDescription="Destrua as torretas sentinelas"
 ; EN: Objective_Info_Attacker="Destroy sentinel"
-Objective_Info_Attacker="Destroy sentinel"
+Objective_Info_Attacker="Destrua a sentinela"
 ; EN: Objective_Info_Defender="Defend sentinel"
-Objective_Info_Defender="Defend sentinel"
+Objective_Info_Defender="Defenda a sentinela"
 
 [DestroyableObjective_SM0]
 ; EN: ObjectiveName="Energy bypass"
-ObjectiveName="Energy bypass"
+ObjectiveName="Painel de força"
 ; EN: DestructionMessage="Destroyed energy bypass..."
-DestructionMessage="Destroyed energy bypass..."
+DestructionMessage="Destruido painel de força..."
 ; EN: ObjectiveDescription="Destroy laser field bypass"
-ObjectiveDescription="Destroy laser field bypass"
+ObjectiveDescription="Destrua o painel do campo de lasers"
 ; EN: Objective_Info_Attacker="Destroy energy bypass"
-Objective_Info_Attacker="Destroy energy bypass"
+Objective_Info_Attacker="Destrua o painel de força"
 ; EN: Objective_Info_Defender="Defend energy bypass"
-Objective_Info_Defender="Defend energy bypass"
+Objective_Info_Defender="Defenda o painel de força"
 
 [DestroyableObjective_SM1]
 ; EN: ObjectiveName="Upper shield generator"
-ObjectiveName="Upper shield generator"
+ObjectiveName="Gerador do escudo superior"
 ; EN: DestructionMessage="Shield Generator Destroyed"
-DestructionMessage="Shield Generator Destroyed"
+DestructionMessage="Gerador do Escudo Destruído"
 ; EN: ObjectiveDescription="Destroy shield generators"
-ObjectiveDescription="Destroy shield generators"
+ObjectiveDescription="Destrua os geradores de escudo"
 ; EN: Objective_Info_Attacker="Destroy upper shield generator "
-Objective_Info_Attacker="Destroy upper shield generator "
+Objective_Info_Attacker="Destrua o gerador do escudo superior "
 ; EN: Objective_Info_Defender="Defend upper shield generator "
-Objective_Info_Defender="Defend upper shield generator "
+Objective_Info_Defender="Defenda o gerador do escudo superior "
 
 [DestroyableObjective_SM2]
 ; EN: ObjectiveName="Upper shield generator"
-ObjectiveName="Upper shield generator"
+ObjectiveName="Gerador do escudo superior"
 ; EN: DestructionMessage="Shield Generator Destroyed"
-DestructionMessage="Shield Generator Destroyed"
+DestructionMessage="Gerador do Escudo Destruído"
 ; EN: ObjectiveDescription="Destroy shield generators"
-ObjectiveDescription="Destroy shield generators"
+ObjectiveDescription="Destrua os geradores de escudo"
 ; EN: Objective_Info_Attacker="Destroy upper shield generator "
-Objective_Info_Attacker="Destroy upper shield generator "
+Objective_Info_Attacker="Destrua o gerador do escudo superior  "
 ; EN: Objective_Info_Defender="Defend upper shield generator "
-Objective_Info_Defender="Defend upper shield generator "
+Objective_Info_Defender="Defenda o gerador do escudo superior "
 
 [DestroyableObjective_SM3]
 ; EN: ObjectiveName="Lower shield generator"
-ObjectiveName="Lower shield generator"
+ObjectiveName="Gerador do escudo inferior"
 ; EN: DestructionMessage="Shield Generator Destroyed"
-DestructionMessage="Shield Generator Destroyed"
+DestructionMessage="Gerador do Escudo Destruído"
 ; EN: ObjectiveDescription="Destroy lower shield generator"
-ObjectiveDescription="Destroy lower shield generator"
+ObjectiveDescription="Destrua o gerador do escudo inferior"
 ; EN: Objective_Info_Attacker="Destroy lower shield generator"
-Objective_Info_Attacker="Destroy lower shield generator"
+Objective_Info_Attacker="Destrua o gerador do escudo inferior"
 ; EN: Objective_Info_Defender="Defend lower shield generator "
-Objective_Info_Defender="Defend lower shield generator "
+Objective_Info_Defender="Defenda o gerador do escudo inferior "
 
 [DestroyableObjective_SM4]
 ; EN: ObjectiveName="Core conductors..."
-ObjectiveName="Core conductors..."
+ObjectiveName="Condutores do reator..."
 ; EN: DestructionMessage="Conductor destroyed!!!"
-DestructionMessage="Conductor destroyed!!!"
+DestructionMessage="Condutor destruído!!!"
 ; EN: ObjectiveDescription="Destroy core conductor"
-ObjectiveDescription="Destroy core conductor"
+ObjectiveDescription="Destrua o condutor do reator"
 ; EN: Objective_Info_Attacker="Destroy the conductor"
-Objective_Info_Attacker="Destroy the conductor"
+Objective_Info_Attacker="Destrua o condutor"
 ; EN: Objective_Info_Defender="Defend the conductor"
-Objective_Info_Defender="Defend the conductor"
+Objective_Info_Defender="Defenda o condutor"
 
 [DestroyableObjective_SM5]
 ; EN: ObjectiveName="Energy bypass"
@@ -228,11 +228,11 @@ Description="First contact with the Skaarj came during the recovery of the priso
 
 [MessageTrigger15]
 ; EN: Message="Prepare to attack!!!"
-Message="Prepare to attack!!!"
+Message="Prepare-se para atacar!!!"
 
 [MessageTrigger17]
 ; EN: Message="Prepare the defense!!!"
-Message="Prepare the defense!!!"
+Message="Prepare-se para defender!!!"
 
 [ProximityObjective0]
 ; EN: ObjectiveName="Landing bay"
@@ -268,15 +268,15 @@ Message="Top force fields down..."
 
 [Trigger_ASMessageTrigger5]
 ; EN: Message="Attackers have landed!!!"
-Message="Attackers have landed!!!"
+Message="Os atacantes pousaram!!!"
 
 [Trigger_ASMessageTrigger7]
 ; EN: Message="Attackers have entered the core!!!"
-Message="Attackers have entered the core!!!"
+Message="Os atacantes entraram no reator!!!"
 
 [Trigger_ASMessageTrigger8]
 ; EN: Message="Core has been destabilized!"
-Message="Core has been destabilized!"
+Message="Reator foi desestabilizado!"
 
 [Trigger_ASMessageTrigger9]
 ; EN: Message="Landing bay force field down"
@@ -320,7 +320,7 @@ LocationName="Core exterior"
 
 [ZoneInfo2]
 ; EN: LocationName="In space"
-LocationName="In space"
+LocationName="No espaço"
 
 [ZoneInfo20]
 ; EN: LocationName="Lower cross path"
