@@ -1,50 +1,50 @@
 ﻿[LevelInfo0]
 ; EN: Title="Serenity"
-Title="Serenity"
+Title="Serenidade"
 
 [LevelSummary]
 ; EN: Title="Serenity"
-Title="Serenity"
+Title="Serenidade"
 ; EN: Description="Feel the gentle breeze on your skin, hear the calming sounds of the forest, watch the fireflies dance in the clearing and surrender yourself to a growing sense of serenity.  Now ... collect your Flak Cannon and wreak havoc!"
-Description="Feel the gentle breeze on your skin, hear the calming sounds of the forest, watch the fireflies dance in the clearing and surrender yourself to a growing sense of serenity.  Now ... collect your Flak Cannon and wreak havoc!"
+Description="Sinta a brisa suave na sua pele, ouça os sons calmantes da floresta, veja os vaga-lumes dançarem na clareira e se entregue a uma crescente sensação de serenidade. Agora ... pegue seu Canhão Flak e quebra tudo!"
 
 [Volume1]
 ; EN: LocationName="blue side of center field"
-LocationName="blue side of center field"
+LocationName="Campo central do lado azul"
 
 [Volume2]
 ; EN: LocationName="center field"
-LocationName="center field"
+LocationName="Campo central"
 
 [Volume3]
 ; EN: LocationName="red base"
-LocationName="red base"
+LocationName="Base Vermelha"
 
 [Volume4]
 ; EN: LocationName="red side of center field"
-LocationName="red side of center field"
+LocationName="Lado vermelho do campo central"
 
 [Volume5]
 ; EN: LocationName="blue base"
-LocationName="blue base"
+LocationName="Base Azul"
 
 [WaterVolume0]
 ; EN: LocationName="in a watery grave"
-LocationName="in a watery grave"
+LocationName="nas profundezas"
 
 [WaterVolume1]
 ; EN: LocationName="in a watery grave"
-LocationName="in a watery grave"
+LocationName="nas profundezas"
 
 [WaterVolume2]
 ; EN: LocationName="hiding in the center field waterfall"
-LocationName="hiding in the center field waterfall"
+LocationName="se escondendo na cascata do campo central"
 
 [xFallingVolume0]
 ; EN: LocationName="falling to a watery grave"
-LocationName="falling to a watery grave"
+LocationName="caindo nas profundezas"
 
 [xFallingVolume1]
 ; EN: LocationName="falling to a watery grave"
-LocationName="falling to a watery grave"
+LocationName="caindo nas profundezas"
 

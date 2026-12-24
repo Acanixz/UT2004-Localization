@@ -1,102 +1,102 @@
 ﻿[LevelInfo0]
 ; EN: Title="Bridge of Fate"
-Title="Bridge of Fate"
+Title="Ponte do Destino"
 
 [LevelSummary]
 ; EN: Title="Bridge of Fate"
-Title="Bridge of Fate"
+Title="Ponte do Destino"
 ; EN: Description="Two sides, a huge cave in between, one bridge going from side to side, bridging the gap between two teams, bridging the gap between hope and despair."
-Description="Two sides, a huge cave in between, one bridge going from side to side, bridging the gap between two teams, bridging the gap between hope and despair."
+Description="Dois lados, uma grande caverna no meio, uma ponte indo de um lado para o outro, ligando o abismo entre duas equipes, ligando o abismo entre esperança e desespero."
 
 [ZoneInfo0]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo1]
 ; EN: LocationName="BLUE Armor Entrance"
-LocationName="BLUE Armor Entrance"
+LocationName="Entrada da Armadura AZUL"
 
 [ZoneInfo10]
 ; EN: LocationName="BLUE Main Entrance"
-LocationName="BLUE Main Entrance"
+LocationName="Entrada Principal AZUL"
 
 [ZoneInfo11]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="BLUE Bomb Room"
+LocationName="Sala de Bombas AZUL"
 
 [ZoneInfo12]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="BLUE Bomb Room"
+LocationName="Sala de Bombas AZUL"
 
 [ZoneInfo13]
 ; EN: LocationName="BLUE BioRifle Entrance"
-LocationName="BLUE BioRifle Entrance"
+LocationName="Sala de Rifle Bio AZUL"
 
 [ZoneInfo14]
 ; EN: LocationName="RED Bomb Room"
-LocationName="RED Bomb Room"
+LocationName="Sala de Bombas VERMELHA"
 
 [ZoneInfo15]
 ; EN: LocationName="RED BioRifle Entrance"
-LocationName="RED BioRifle Entrance"
+LocationName="Sala de Rifle Bio VERMELHA"
 
 [ZoneInfo16]
 ; EN: LocationName="RED Armor Entrance"
-LocationName="RED Armor Entrance"
+LocationName="Entrada da Armadura VERMELHA"
 
 [ZoneInfo17]
 ; EN: LocationName="RED Armor Entrance"
-LocationName="RED Armor Entrance"
+LocationName="Entrada da Armadura VERMELHA"
 
 [ZoneInfo18]
 ; EN: LocationName="RED BioRifle Entrance"
-LocationName="RED BioRifle Entrance"
+LocationName="Sala de Rifle Bio VERMELHA"
 
 [ZoneInfo19]
 ; EN: LocationName="RED Main Entrance"
-LocationName="RED Main Entrance"
+LocationName="Entrada Principal VERMELHA"
 
 [ZoneInfo20]
 ; EN: LocationName="RED BioRifle Entrance"
-LocationName="RED BioRifle Entrance"
+LocationName="Sala de Rifle Bio VERMELHA"
 
 [ZoneInfo21]
 ; EN: LocationName="RED Bomb Room"
-LocationName="RED Bomb Room"
+LocationName="Sala de Bombas VERMELHA"
 
 [ZoneInfo22]
 ; EN: LocationName="RED Bomb Room"
-LocationName="RED Bomb Room"
+LocationName="Sala de Bombas VERMELHA"
 
 [ZoneInfo23]
 ; EN: LocationName="RED Armor Entrance"
-LocationName="RED Armor Entrance"
+LocationName="Entrada da Armadura VERMELHA"
 
 [ZoneInfo3]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="BLUE Bomb Room"
+LocationName="Sala de Bombas AZUL"
 
 [ZoneInfo4]
 ; EN: LocationName="BLUE Pillar Room"
-LocationName="BLUE Pillar Room"
+LocationName="Sala do Pilar AZUL"
 
 [ZoneInfo5]
 ; EN: LocationName="BLUE BioRifle Entrance"
-LocationName="BLUE BioRifle Entrance"
+LocationName="Sala de Rifle Bio AZUL"
 
 [ZoneInfo6]
 ; EN: LocationName="BLUE Armor Entrance"
-LocationName="BLUE Armor Entrance"
+LocationName="Entrada da Armadura AZUL"
 
 [ZoneInfo7]
 ; EN: LocationName="RED Pillar Room"
-LocationName="RED Pillar Room"
+LocationName="Sala do Pilar VERMELHA"
 
 [ZoneInfo8]
 ; EN: LocationName="BLUE Armor Entrance"
-LocationName="BLUE Armor Entrance"
+LocationName="Entrada da Armadura AZUL"
 
 [ZoneInfo9]
 ; EN: LocationName="BLUE BioRifle Entrance"
-LocationName="BLUE BioRifle Entrance"
+LocationName="Sala de Rifle Bio AZUL"
 

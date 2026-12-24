@@ -1,160 +1,160 @@
 ﻿[LevelInfo0]
 ; EN: Title="Slaughterhouse"
-Title="Slaughterhouse"
+Title="Matadouro"
 ; EN: LevelEnterText="The Slaughterhouse"
-LevelEnterText="The Slaughterhouse"
+LevelEnterText="O Matadouro"
 
 [LevelSummary]
 ; EN: Title="Slaughterhouse"
-Title="Slaughterhouse"
+Title="Matadouro"
 ; EN: LevelEnterText="The Slaughterhouse"
-LevelEnterText="The Slaughterhouse"
+LevelEnterText="O Matadouro"
 
 [ZoneInfo0]
 ; EN: LocationName="Blue Meat Storage"
-LocationName="Blue Meat Storage"
+LocationName="Armazém de Carne Azul"
 
 [ZoneInfo1]
 ; EN: LocationName="Blue Spawnroom Beta"
-LocationName="Blue Spawnroom Beta"
+LocationName="Sala de Spawn Azul Beta"
 
 [ZoneInfo10]
 ; EN: LocationName="Blue Drain Room"
-LocationName="Blue Drain Room"
+LocationName="Sala de Drenagem Azul"
 
 [ZoneInfo11]
 ; EN: LocationName="Blue Meat Storage Entrance"
-LocationName="Blue Meat Storage Entrance"
+LocationName="Entrada do Armazém de Carne Azul"
 
 [ZoneInfo12]
 ; EN: LocationName="Red Freezer"
-LocationName="Red Freezer"
+LocationName="Freezer Vermelho"
 
 [ZoneInfo13]
 ; EN: LocationName="Red Bomb Gate"
-LocationName="Red Bomb Gate"
+LocationName="Portão da Bomba Vermelho"
 
 [ZoneInfo14]
 ; EN: LocationName="Red Spawnroom Beta"
-LocationName="Red Spawnroom Beta"
+LocationName="Sala de Spawn Vermelho Beta"
 
 [ZoneInfo15]
 ; EN: LocationName="Red Back Hallway"
-LocationName="Red Back Hallway"
+LocationName="Sala de Passagem Traseira Vermelha"
 
 [ZoneInfo16]
 ; EN: LocationName="Red Fountains"
-LocationName="Red Fountains"
+LocationName="Fontes Vermelhas"
 
 [ZoneInfo17]
 ; EN: LocationName="Blue Spawnroom Alpha"
-LocationName="Blue Spawnroom Alpha"
+LocationName="Sala de Spawn Azul Alpha"
 
 [ZoneInfo18]
 ; EN: LocationName="Red Chapel"
-LocationName="Red Chapel"
+LocationName="Capela Vermelha"
 
 [ZoneInfo19]
 ; EN: LocationName="Red Drainage"
-LocationName="Red Drainage"
+LocationName="Drenagem Vermelha"
 
 [ZoneInfo2]
 ; EN: LocationName="Blue Bomb Gate"
-LocationName="Blue Bomb Gate"
+LocationName="Portão da Bomba Azul"
 
 [ZoneInfo20]
 ; EN: LocationName="This guy's Chuck.  Ground Chuck in the Blue room"
-LocationName="This guy's Chuck.  Ground Chuck in the Blue room"
+LocationName="Esse é o Patinho. Patinho moído na sala Azul"
 
 [ZoneInfo21]
 ; EN: LocationName="Red Spawnroom Alpha"
-LocationName="Red Spawnroom Alpha"
+LocationName="Sala de Spawn Vermelho Alpha"
 
 [ZoneInfo22]
 ; EN: LocationName="Red Saw Hallway"
-LocationName="Red Saw Hallway"
+LocationName="Corredor da Serra Vermelha"
 
 [ZoneInfo23]
 ; EN: LocationName="Blue Courtyard"
-LocationName="Blue Courtyard"
+LocationName="Praça Azul"
 
 [ZoneInfo24]
 ; EN: LocationName="OOoh, he's dead in the Red"
-LocationName="OOoh, he's dead in the Red"
+LocationName="OOoh, ele acabou no Vermelho"
 
 [ZoneInfo25]
 ; EN: LocationName="Blue Courtyard"
-LocationName="Blue Courtyard"
+LocationName="Praça Azul"
 
 [ZoneInfo26]
 ; EN: LocationName="Blue Main Hall"
-LocationName="Blue Main Hall"
+LocationName="Hall Principal Azul"
 
 [ZoneInfo27]
 ; EN: LocationName="Blue Saw Hallway"
-LocationName="Blue Saw Hallway"
+LocationName="Corredor da Serra Azul"
 
 [ZoneInfo28]
 ; EN: LocationName="Blue Meat Storage"
-LocationName="Blue Meat Storage"
+LocationName="Armazém de Carne Azul"
 
 [ZoneInfo29]
 ; EN: LocationName="Red Saw Hallway"
-LocationName="Red Saw Hallway"
+LocationName="Corredor da Serra Vermelha"
 
 [ZoneInfo3]
 ; EN: LocationName="Blue Saw Hallway"
-LocationName="Blue Saw Hallway"
+LocationName="Corredor da Serra Azul"
 
 [ZoneInfo30]
 ; EN: LocationName="Red Main Hall"
-LocationName="Red Main Hall"
+LocationName="Hall Principal Vermelho"
 
 [ZoneInfo35]
 ; EN: LocationName="Red Pipe"
-LocationName="Red Pipe"
+LocationName="Cano Vermelho"
 
 [ZoneInfo36]
 ; EN: LocationName="Red Courtyard"
-LocationName="Red Courtyard"
+LocationName="Praça Vermelha"
 
 [ZoneInfo37]
 ; EN: LocationName="Blue Pipe"
-LocationName="Blue Pipe"
+LocationName="Cano Azul"
 
 [ZoneInfo38]
 ; EN: LocationName="Red Freezer Entrance"
-LocationName="Red Freezer Entrance"
+LocationName="Entrada do Freezer Vermelho"
 
 [ZoneInfo4]
 ; EN: LocationName="Blue Chapel"
-LocationName="Blue Chapel"
+LocationName="Capela Azul"
 
 [ZoneInfo5]
 ; EN: LocationName="Blue Fountains"
-LocationName="Blue Fountains"
+LocationName="Fontes Azuis"
 
 [ZoneInfo6]
 ; EN: LocationName="Blue Back Hallway"
-LocationName="Blue Back Hallway"
+LocationName="Corredor Traseiro Azul"
 
 [ZoneInfo7]
 ; EN: LocationName="Bomb Courtyard"
-LocationName="Bomb Courtyard"
+LocationName="Praça da Bomba"
 
 [ZoneInfo8]
 ; EN: LocationName="Red Courtyard"
-LocationName="Red Courtyard"
+LocationName="Praça Vermelha"
 
 [ZoneInfo9]
 ; EN: LocationName="Red Freezer"
-LocationName="Red Freezer"
+LocationName="Freezer Vermelho"
 
 [xBombDelivery0]
 ; EN: ObjectiveName="Blue Bombgoal"
-ObjectiveName="Blue Bombgoal"
+ObjectiveName="Gol da Bomba Azul"
 
 [xBombDelivery2]
 ; EN: ObjectiveName="Red Bombgoal"
-ObjectiveName="Red Bombgoal"
+ObjectiveName="Gol da Bomba Vermelho"
 

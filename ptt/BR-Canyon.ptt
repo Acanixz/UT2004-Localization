@@ -1,50 +1,50 @@
 ﻿[LevelInfo0]
 ; EN: Title="Canyon"
-Title="Canyon"
+Title="Cânion"
 
 [LevelSummary]
 ; EN: Title="Canyon"
-Title="Canyon"
+Title="Cânion"
 ; EN: Description="Vicious, bloody combat and the great outdoors - who could ask for more?  This small arena is divided by a fast moving, deadly river.  Swimming is NOT recommended."
-Description="Vicious, bloody combat and the great outdoors - who could ask for more?  This small arena is divided by a fast moving, deadly river.  Swimming is NOT recommended."
+Description="Um combate sangrento e brutal ao ar livre - tem algo melhor que isso? Esta pequena arena é dividida por um rio rápido e mortal.  Nadar NÃO é recomendado."
 
 [Volume1]
 ; EN: LocationName="Blue Sniper Roost"
-LocationName="Blue Sniper Roost"
+LocationName="Posto de Sniper AZUL"
 
 [Volume2]
 ; EN: LocationName="Blue Bomb Goal"
-LocationName="Blue Bomb Goal"
+LocationName="Sala de Bombas AZUL"
 
 [Volume3]
 ; EN: LocationName="Blue South Spawn Pool"
-LocationName="Blue South Spawn Pool"
+LocationName="Sala de Spawn do Sul AZUL"
 
 [Volume4]
 ; EN: LocationName="Blue North Spawn Pool"
-LocationName="Blue North Spawn Pool"
+LocationName="Sala de Spawn do Norte AZUL"
 
 [Volume6]
 ; EN: LocationName="Red Sniper Roost"
-LocationName="Red Sniper Roost"
+LocationName="Posto de Sniper VERMELHO"
 
 [Volume7]
 ; EN: LocationName="Red North Spawn Pool"
-LocationName="Red North Spawn Pool"
+LocationName="Sala de Spawn do Norte VERMELHO"
 
 [Volume8]
 ; EN: LocationName="Red South Spawn Pool"
-LocationName="Red South Spawn Pool"
+LocationName="Sala de Spawn do Sul VERMELHO"
 
 [Volume9]
 ; EN: LocationName="Red Bomb Goal"
-LocationName="Red Bomb Goal"
+LocationName="Sala de Bombas VERMELHA"
 
 [WaterVolume0]
 ; EN: LocationName="With the Fishes"
-LocationName="With the Fishes"
+LocationName="Com os Peixes"
 
 [ZoneInfo1]
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de fora"
 

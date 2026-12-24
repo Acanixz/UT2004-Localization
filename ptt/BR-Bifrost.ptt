@@ -1,68 +1,68 @@
 ﻿[LevelInfo0]
 ; EN: Title="Bifrost Bases"
-Title="Bifrost Bases"
+Title="Bases Bifrost"
 
 [LevelSummary]
 ; EN: Title="Bifrost Bases"
-Title="Bifrost Bases"
+Title="Bases Bifrost"
 
 [ZoneInfo1]
 ; EN: LocationName="BLUE Front Room"
-LocationName="BLUE Front Room"
+LocationName="Sala Frontal AZUL"
 
 [ZoneInfo12]
 ; EN: LocationName="RED Front Room"
-LocationName="RED Front Room"
+LocationName="Sala Frontal VERMELHA"
 
 [ZoneInfo13]
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de fora"
 
 [ZoneInfo14]
 ; EN: LocationName="RED Hallway"
-LocationName="RED Hallway"
+LocationName="Corredor VERMELHO"
 
 [ZoneInfo15]
 ; EN: LocationName="RED Bomb Room"
-LocationName="RED Bomb Room"
+LocationName="Sala de Bombas VERMELHA"
 
 [ZoneInfo16]
 ; EN: LocationName="BLUE Hallway"
-LocationName="BLUE Hallway"
+LocationName="Corredor AZUL"
 
 [ZoneInfo17]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="BLUE Bomb Room"
+LocationName="Sala de Bombas AZUL"
 
 [ZoneInfo2]
 ; EN: LocationName="RED Bomb Room"
-LocationName="RED Bomb Room"
+LocationName="Sala de Bombas VERMELHA"
 
 [ZoneInfo4]
 ; EN: LocationName="BLUE Hallway"
-LocationName="BLUE Hallway"
+LocationName="Corredor AZUL"
 
 [ZoneInfo5]
 ; EN: LocationName="RED Hallway"
-LocationName="RED Hallway"
+LocationName="Corredor VERMELHO"
 
 [ZoneInfo6]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="BLUE Bomb Room"
+LocationName="Sala de Bombas AZUL"
 
 [ZoneInfo7]
 ; EN: LocationName="RED Entrance"
-LocationName="RED Entrance"
+LocationName="Entrada VERMELHA"
 
 [ZoneInfo9]
 ; EN: LocationName="BLUE Entrance"
-LocationName="BLUE Entrance"
+LocationName="Entrada AZUL"
 
 [xBombDelivery0]
 ; EN: DestructionMessage="Red Team Scores!"
-DestructionMessage="Red Team Scores!"
+DestructionMessage="Equipe Vermelha Pontua!"
 
 [xBombDelivery1]
 ; EN: DestructionMessage="Blue Team Scores!"
-DestructionMessage="Blue Team Scores!"
+DestructionMessage="Equipe Azul Pontua!"
 

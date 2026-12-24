@@ -1,48 +1,48 @@
 ﻿[LevelInfo0]
 ; EN: Title="Ice Fields"
-Title="Ice Fields"
+Title="Campos de Gelo"
 
 [LevelSummary]
 ; EN: Title="Ice Fields"
-Title="Ice Fields"
+Title="Campos de Gelo"
 
 [Volume0]
 ; EN: LocationName="Blue Base"
-LocationName="Blue Base"
+LocationName="Base Azul"
 
 [Volume1]
 ; EN: LocationName="Red Base"
-LocationName="Red Base"
+LocationName="Base Vermelha"
 
 [Volume2]
 ; EN: LocationName="Red Base Entrance"
-LocationName="Red Base Entrance"
+LocationName="Entrada da Base Vermelha"
 
 [Volume3]
 ; EN: LocationName="Below Red Base"
-LocationName="Below Red Base"
+LocationName="Abaixo da Base Vermelha"
 
 [Volume4]
 ; EN: LocationName="Below Red Base"
-LocationName="Below Red Base"
+LocationName="Abaixo da Base Vermelha"
 
 [Volume5]
 ; EN: LocationName="Blue Base Entrance"
-LocationName="Blue Base Entrance"
+LocationName="Entrada da Base Azul"
 
 [Volume6]
 ; EN: LocationName="Middle Area"
-LocationName="Middle Area"
+LocationName="Area do Meio"
 
 [Volume7]
 ; EN: LocationName="Below Blue Base"
-LocationName="Below Blue Base"
+LocationName="Abaixo da Base Azul"
 
 [Volume8]
 ; EN: LocationName="Below Blue Base"
-LocationName="Below Blue Base"
+LocationName="Abaixo da Base Azul"
 
 [Volume9]
 ; EN: LocationName="Super Shield Area"
-LocationName="Super Shield Area"
+LocationName="Area do Super Escudo"
 

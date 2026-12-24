@@ -1,134 +1,134 @@
 ﻿[LevelInfo0]
 ; EN: Title="ElecFields"
-Title="ElecFields"
+Title="Campos Elétricos"
 
 [LevelSummary]
 ; EN: Title="ElecFields"
-Title="ElecFields"
+Title="Campos Elétricos"
 ; EN: Description="The static towers of the Marakan flow have proven to be one of the most popular venues in the Tournaments since their introduction last season. The true nature of the modern gladiator is revealed as participants butcher their way to victory. Whether competing in CTF or Bombing Run competitions, players must keep one thing in mind at all times as they do battle in the poisonous skies of Purgatory -- It's a long way down."
-Description="The static towers of the Marakan flow have proven to be one of the most popular venues in the Tournaments since their introduction last season. The true nature of the modern gladiator is revealed as participants butcher their way to victory. Whether competing in CTF or Bombing Run competitions, players must keep one thing in mind at all times as they do battle in the poisonous skies of Purgatory -- It's a long way down."
+Description="As torres estáticas do fluxo Marakan provaram ser um dos locais mais populares nos Torneios desde a sua introdução na última temporada. A verdadeira natureza do gladiador moderno é revelada à medida que os participantes massacraram seu caminho até a vitória. Seja competindo por bandeiras ou competições de bombas, os jogadores devem manter uma coisa em mente o tempo todo enquanto lutam nos céus venenosos do Purgatório -- É uma longa descida."
 
 [Volume0]
 ; EN: LocationName="Blue Front"
-LocationName="Blue Front"
+LocationName="Sala de Fronte Azul"
 
 [Volume1]
 ; EN: LocationName="Blue Spawning Area"
-LocationName="Blue Spawning Area"
+LocationName="Area de Spawn Azul"
 
 [Volume10]
 ; EN: LocationName="Red North Base Ramp"
-LocationName="Red North Base Ramp"
+LocationName="Rampa da Base Norte Vermelha"
 
 [Volume11]
 ; EN: LocationName="Red South Base Ramp"
-LocationName="Red South Base Ramp"
+LocationName="Rampa da Base Sul Vermelha"
 
 [Volume12]
 ; EN: LocationName="Blue South Front Lower Ramp"
-LocationName="Blue South Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Sul Azul"
 
 [Volume13]
 ; EN: LocationName="Red North Front Lower Ramp"
-LocationName="Red North Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Norte Vermelha"
 
 [Volume14]
 ; EN: LocationName="Blue South Front Lower Ramp"
-LocationName="Blue South Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Sul Azul"
 
 [Volume15]
 ; EN: LocationName="Blue North Front Lower Ramp"
-LocationName="Blue North Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Norte Azul"
 
 [Volume16]
 ; EN: LocationName="Red North Front Lower Ramp"
-LocationName="Red North Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Norte Vermelha"
 
 [Volume17]
 ; EN: LocationName="Red South Front Lower Ramp"
-LocationName="Red South Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Sul Vermelha"
 
 [Volume18]
 ; EN: LocationName="Top Middle Area"
-LocationName="Top Middle Area"
+LocationName="Area Superior do Meio"
 
 [Volume19]
 ; EN: LocationName="Tower Area"
-LocationName="Tower Area"
+LocationName="Area da Torre"
 
 [Volume2]
 ; EN: LocationName="Lower Middle Area"
-LocationName="Lower Middle Area"
+LocationName="Area Inferior do Meio"
 
 [Volume20]
 ; EN: LocationName="Blue Front Upper Ramp"
-LocationName="Blue Front Upper Ramp"
+LocationName="Rampa Superior da Fronte Azul"
 
 [Volume21]
 ; EN: LocationName="Blue Front Upper Ramp"
-LocationName="Blue Front Upper Ramp"
+LocationName="Rampa Superior da Fronte Azul"
 
 [Volume22]
 ; EN: LocationName="Blue Front Upper Ramp"
-LocationName="Blue Front Upper Ramp"
+LocationName="Rampa Superior da Fronte Azul"
 
 [Volume23]
 ; EN: LocationName="Red Front Upper Ramp"
-LocationName="Red Front Upper Ramp"
+LocationName="Rampa Superior da Fronte Vermelha"
 
 [Volume24]
 ; EN: LocationName="Red Front Upper Ramp"
-LocationName="Red Front Upper Ramp"
+LocationName="Rampa Superior da Fronte Vermelha"
 
 [Volume25]
 ; EN: LocationName="Red Front Upper Ramp"
-LocationName="Red Front Upper Ramp"
+LocationName="Rampa Superior da Fronte Vermelha"
 
 [Volume26]
 ; EN: LocationName="Red South Front Lower Ramp"
-LocationName="Red South Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Sul Vermelha"
 
 [Volume27]
 ; EN: LocationName="Blue North Front Lower Ramp"
-LocationName="Blue North Front Lower Ramp"
+LocationName="Rampa Inferior da Fronte Norte Azul"
 
 [Volume28]
 ; EN: LocationName="Blue Base"
-LocationName="Blue Base"
+LocationName="Base Azul"
 
 [Volume29]
 ; EN: LocationName="Shield Platform"
-LocationName="Shield Platform"
+LocationName="Plataforma de Escudo"
 
 [Volume3]
 ; EN: LocationName="Red Spawning Area"
-LocationName="Red Spawning Area"
+LocationName="Area de Spawn Vermelha"
 
 [Volume4]
 ; EN: LocationName="Red Front"
-LocationName="Red Front"
+LocationName="Fronte Vermelha"
 
 [Volume5]
 ; EN: LocationName="Blue South Base Ramp"
-LocationName="Blue South Base Ramp"
+LocationName="Rampa da Base Sul Azul"
 
 [Volume6]
 ; EN: LocationName="Blue North Base Ramp"
-LocationName="Blue North Base Ramp"
+LocationName="Rampa da Base Norte Azul"
 
 [Volume7]
 ; EN: LocationName="Red Base"
-LocationName="Red Base"
+LocationName="Base Vermelha"
 
 [Volume8]
 ; EN: LocationName="Red Front"
-LocationName="Red Front"
+LocationName="Fronte Vermelha"
 
 [Volume9]
 ; EN: LocationName="Blue Front"
-LocationName="Blue Front"
+LocationName="Fronte Azul"
 
 [ZoneInfo0]
 ; EN: LocationName="Outside"
-LocationName="Outside"
+LocationName="Lado de fora"
 
