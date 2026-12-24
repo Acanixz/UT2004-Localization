@@ -1,122 +1,122 @@
 ﻿[LevelInfo0]
 ; EN: Title="Absolute Zero"
-Title="Absolute Zero"
+Title="Zero Absoluto"
 
 [LevelSummary]
 ; EN: Title="Absolute Zero"
-Title="Absolute Zero"
+Title="Zero Absoluto"
 ; EN: Description="Absolute Zero was initially constructed as a scientific outpost to study glacial drift. Over the years, global warming and massive earth tremors nearly shook the base off of its foundation. The researchers and scientists were hastily evacuated and Liandri quickly purchased the base for the Tournament. The warm reception given to you by your team may help offset the sub-zero temperatures, but don't get too comfortable, your foes have something much colder in store for you..."
-Description="Absolute Zero was initially constructed as a scientific outpost to study glacial drift. Over the years, global warming and massive earth tremors nearly shook the base off of its foundation. The researchers and scientists were hastily evacuated and Liandri quickly purchased the base for the Tournament. The warm reception given to you by your team may help offset the sub-zero temperatures, but don't get too comfortable, your foes have something much colder in store for you..."
+Description="Zero Absoluto foi inicialmente construído como uma base científica para estudar o deslocamento glacial. Ao longo dos anos, o aquecimento global e terremotos massivos quase fizeram com que a base fosse arrancada de sua fundação. Os pesquisadores e cientistas foram evacuados as pressas e a Liandri rapidamente comprou a base para o Torneio. A recepção calorosa dada por sua equipe pode ajudar a compensar as temperaturas abaixo de zero, mas não se acostume, seus inimigos têm algo muito mais frio reservado para você..."
 
 [Volume0]
 ; EN: LocationName="Red Lower Generator Room"
-LocationName="Red Lower Generator Room"
+LocationName="Sala do Gerador Inferior Vermelho"
 
 [Volume1]
 ; EN: LocationName="Blue Lower Generator Room"
-LocationName="Blue Lower Generator Room"
+LocationName="Sala do Gerador Inferior Azul"
 
 [Volume10]
 ; EN: LocationName="Blue Lower Hall"
-LocationName="Blue Lower Hall"
+LocationName="Corredor Inferior Azul"
 
 [Volume11]
 ; EN: LocationName="Red Lower Hall"
-LocationName="Red Lower Hall"
+LocationName="Corredor Inferior Vermelho"
 
 [Volume12]
 ; EN: LocationName="Red Flag Room"
-LocationName="Red Flag Room"
+LocationName="Sala da Bandeira Vermelha"
 
 [Volume13]
 ; EN: LocationName="Blue Flag Room"
-LocationName="Blue Flag Room"
+LocationName="Sala da Bandeira Azul"
 
 [Volume14]
 ; EN: LocationName="Blue Upper Hall A-Side"
-LocationName="Blue Upper Hall A-Side"
+LocationName="Corredor Superior Azul Lado A"
 
 [Volume15]
 ; EN: LocationName="Blue Upper Hall B-Side"
-LocationName="Blue Upper Hall B-Side"
+LocationName="Corredor Superior Azul Lado B"
 
 [Volume16]
 ; EN: LocationName="Blue Flag Stairs"
-LocationName="Blue Flag Stairs"
+LocationName="Escadas da Bandeira Azul"
 
 [Volume17]
 ; EN: LocationName="Red Upper Hall A-Side"
-LocationName="Red Upper Hall A-Side"
+LocationName="Corredor Superior Vermelho Lado A"
 
 [Volume18]
 ; EN: LocationName="Red Upper Hall B-Side"
-LocationName="Red Upper Hall B-Side"
+LocationName="Corredor Superior Vermelho Lado B"
 
 [Volume19]
 ; EN: LocationName="Red Flag Stairs"
-LocationName="Red Flag Stairs"
+LocationName="Escadas da Bandeira Vermelha"
 
 [Volume2]
 ; EN: LocationName="Blue Upper Generator Room"
-LocationName="Blue Upper Generator Room"
+LocationName="Sala do Gerador Superior Azul"
 
 [Volume20]
 ; EN: LocationName="Red Upper Hall"
-LocationName="Red Upper Hall"
+LocationName="Corredor Superior Vermelho"
 
 [Volume21]
 ; EN: LocationName="Blue Upper Hall"
-LocationName="Blue Upper Hall"
+LocationName="Corredor Superior Azul"
 
 [Volume23]
 ; EN: LocationName="Ion Painter Bridge"
-LocationName="Ion Painter Bridge"
+LocationName="Ponte do Pintor Iônico"
 
 [Volume24]
 ; EN: LocationName="Redeemer Bridge"
-LocationName="Redeemer Bridge"
+LocationName="Ponte do Redentor"
 
 [Volume25]
 ; EN: LocationName="Blue Sniper Tower: Redeemer Side"
-LocationName="Blue Sniper Tower: Redeemer Side"
+LocationName="Torre de Sniper Azul: Lado do Redentor"
 
 [Volume26]
 ; EN: LocationName="Blue Sniper Tower: Painter Side"
-LocationName="Blue Sniper Tower: Painter Side"
+LocationName="Torre de Sniper Azul: Lado do Pintor"
 
 [Volume27]
 ; EN: LocationName="Red Sniper Tower: Redeemer Side"
-LocationName="Red Sniper Tower: Redeemer Side"
+LocationName="Torre de Sniper Vermelho: Lado do Redentor"
 
 [Volume28]
 ; EN: LocationName="Red Sniper Tower: Painter Side"
-LocationName="Red Sniper Tower: Painter Side"
+LocationName="Torre de Sniper Vermelho: Lado do Pintor"
 
 [Volume29]
 ; EN: LocationName="Blue Outside"
-LocationName="Blue Outside"
+LocationName="Lado de Fora Azul"
 
 [Volume3]
 ; EN: LocationName="Red Upper Generator Room"
-LocationName="Red Upper Generator Room"
+LocationName="Sala do Gerador Superior Vermelho"
 
 [Volume30]
 ; EN: LocationName="Red Outside"
-LocationName="Red Outside"
+LocationName="Lado de Fora Vermelho"
 
 [Volume6]
 ; EN: LocationName="Red Lower Hall B-Side"
-LocationName="Red Lower Hall B-Side"
+LocationName="Corredor Inferior Vermelho Lado B"
 
 [Volume7]
 ; EN: LocationName="Red Lower Hall A-Side"
-LocationName="Red Lower Hall A-Side"
+LocationName="Corredor Inferior Vermelho Lado A"
 
 [Volume8]
 ; EN: LocationName="Blue Lower Hall B-Side"
-LocationName="Blue Lower Hall B-Side"
+LocationName="Corredor Inferior Azul Lado B"
 
 [Volume9]
 ; EN: LocationName="Blue Lower Hall A-Side"
-LocationName="Blue Lower Hall A-Side"
+LocationName="Corredor Inferior Azul Lado A"
 

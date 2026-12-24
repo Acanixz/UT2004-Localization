@@ -1,122 +1,122 @@
 ﻿[LevelInfo0]
 ; EN: Title="Concentrate"
-Title="Concentrate"
+Title="Concentração"
 
 [LevelSummary]
 ; EN: Title="Concentrate"
-Title="Concentrate"
+Title="Concentração"
 ; EN: Description="On this derelict outpost set deep in the Elorean Seas, there is no escape for the struggling... except through victory.  The only way out is through."
-Description="On this derelict outpost set deep in the Elorean Seas, there is no escape for the struggling... except through victory.  The only way out is through."
+Description="Neste posto abandonado, localizado profundamente nos Mares de Elorean, não há escapatória para quem se debate... exceto através da vitória. A única forma de sair é atravessando."
 
 [PhysicsVolume0]
 ; EN: LocationName="Red Spike Pit"
-LocationName="Red Spike Pit"
+LocationName="Fosso de Espinhos Vermelho"
 
 [PhysicsVolume1]
 ; EN: LocationName="Blue Spike Pit"
-LocationName="Blue Spike Pit"
+LocationName="Fosso de Espinhos Azul"
 
 [PhysicsVolume2]
 ; EN: LocationName="Blue Spike Pit"
-LocationName="Blue Spike Pit"
+LocationName="Fosso de Espinhos Azul"
 
 [PhysicsVolume3]
 ; EN: LocationName="Blue Spike Pit"
-LocationName="Blue Spike Pit"
+LocationName="Fosso de Espinhos Azul"
 
 [PhysicsVolume4]
 ; EN: LocationName="Red Spike Pit"
-LocationName="Red Spike Pit"
+LocationName="Fosso de Espinhos Vermelho"
 
 [PhysicsVolume5]
 ; EN: LocationName="Red Spike Pit"
-LocationName="Red Spike Pit"
+LocationName="Fosso de Espinhos Vermelho"
 
 [Volume1]
 ; EN: LocationName="Blue Flag Pit"
-LocationName="Blue Flag Pit"
+LocationName="Poço da Bandeira Azul"
 
 [Volume10]
 ; EN: LocationName="Red Upper Area"
-LocationName="Red Upper Area"
+LocationName="Area Superior Vermelha"
 
 [Volume11]
 ; EN: LocationName="Red Flag Room"
-LocationName="Red Flag Room"
+LocationName="Sala da Bandeira Vermelha"
 
 [Volume12]
 ; EN: LocationName="Red Spawn Area"
-LocationName="Red Spawn Area"
+LocationName="Área de Spawn Vermelha"
 
 [Volume3]
 ; EN: LocationName="Central Area"
-LocationName="Central Area"
+LocationName="Área Central"
 
 [Volume4]
 ; EN: LocationName="Blue Upper Area"
-LocationName="Blue Upper Area"
+LocationName="Área Superior Azul"
 
 [Volume5]
 ; EN: LocationName="Blue Upper Area"
-LocationName="Blue Upper Area"
+LocationName="Área Superior Azul"
 
 [Volume6]
 ; EN: LocationName="Blue Flag Room"
-LocationName="Blue Flag Room"
+LocationName="Sala da Bandeira Azul"
 
 [Volume7]
 ; EN: LocationName="Red Flag Pit"
-LocationName="Red Flag Pit"
+LocationName="Poço da Bandeira Vermelha"
 
 [Volume8]
 ; EN: LocationName="Blue Spawn Area"
-LocationName="Blue Spawn Area"
+LocationName="Área de Spawn Azul"
 
 [Volume9]
 ; EN: LocationName="Red Upper Area"
-LocationName="Red Upper Area"
+LocationName="Área Superior Vermelha"
 
 [ZoneInfo0]
 ; EN: LocationName="Somewhere Else"
-LocationName="Somewhere Else"
+LocationName="Outro Lugar"
 
 [ZoneInfo1]
 ; EN: LocationName="Red Upper Corridor"
-LocationName="Red Upper Corridor"
+LocationName="Corredor Superior Vermelho"
 
 [ZoneInfo2]
 ; EN: LocationName="Red Lower Corridor"
-LocationName="Red Lower Corridor"
+LocationName="Corredor Inferior Vermelho"
 
 [ZoneInfo3]
 ; EN: LocationName="Blue Lower Corridor"
-LocationName="Blue Lower Corridor"
+LocationName="Corredor Inferior Azul"
 
 [ZoneInfo4]
 ; EN: LocationName="Blue Upper Corridor"
-LocationName="Blue Upper Corridor"
+LocationName="Corredor Superior Azul"
 
 [ZoneInfo5]
 ; EN: LocationName="Blue Base"
-LocationName="Blue Base"
+LocationName="Base Azul"
 
 [ZoneInfo6]
 ; EN: LocationName="Red Base"
-LocationName="Red Base"
+LocationName="Base Vermelha"
 
 [fell_nogibs]
 ; EN: DeathString="%o was spiked."
-DeathString="%o was spiked."
+DeathString="%o foi empalado."
 ; EN: FemaleSuicide="%o was spiked."
-FemaleSuicide="%o was spiked."
+FemaleSuicide="%o foi empalada."
 ; EN: MaleSuicide="%o was spiked."
-MaleSuicide="%o was spiked."
+MaleSuicide="%o foi empalado."
 
 [fell_nogibs2]
 ; EN: DeathString="%o fell off."
-DeathString="%o fell off."
+DeathString="%o caiu."
 ; EN: FemaleSuicide="%o fell off."
-FemaleSuicide="%o fell off."
+FemaleSuicide="%o caiu."
 ; EN: MaleSuicide="%o fell off."
-MaleSuicide="%o fell off."
+MaleSuicide="%o caiu."
 
