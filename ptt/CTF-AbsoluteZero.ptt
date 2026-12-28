@@ -18,11 +18,11 @@ LocationName="Sala do Gerador Inferior Azul"
 
 [Volume10]
 ; EN: LocationName="Blue Lower Hall"
-LocationName="Corredor Inferior Azul"
+LocationName="Hall Inferior Azul"
 
 [Volume11]
 ; EN: LocationName="Red Lower Hall"
-LocationName="Corredor Inferior Vermelho"
+LocationName="Hall Inferior Vermelho"
 
 [Volume12]
 ; EN: LocationName="Red Flag Room"
@@ -34,11 +34,11 @@ LocationName="Sala da Bandeira Azul"
 
 [Volume14]
 ; EN: LocationName="Blue Upper Hall A-Side"
-LocationName="Corredor Superior Azul Lado A"
+LocationName="Hall Superior Azul Lado A"
 
 [Volume15]
 ; EN: LocationName="Blue Upper Hall B-Side"
-LocationName="Corredor Superior Azul Lado B"
+LocationName="Hall Superior Azul Lado B"
 
 [Volume16]
 ; EN: LocationName="Blue Flag Stairs"
@@ -46,11 +46,11 @@ LocationName="Escadas da Bandeira Azul"
 
 [Volume17]
 ; EN: LocationName="Red Upper Hall A-Side"
-LocationName="Corredor Superior Vermelho Lado A"
+LocationName="Hall Superior Vermelho Lado A"
 
 [Volume18]
 ; EN: LocationName="Red Upper Hall B-Side"
-LocationName="Corredor Superior Vermelho Lado B"
+LocationName="Hall Superior Vermelho Lado B"
 
 [Volume19]
 ; EN: LocationName="Red Flag Stairs"
@@ -62,11 +62,11 @@ LocationName="Sala do Gerador Superior Azul"
 
 [Volume20]
 ; EN: LocationName="Red Upper Hall"
-LocationName="Corredor Superior Vermelho"
+LocationName="Hall Superior Vermelho"
 
 [Volume21]
 ; EN: LocationName="Blue Upper Hall"
-LocationName="Corredor Superior Azul"
+LocationName="Hall Superior Azul"
 
 [Volume23]
 ; EN: LocationName="Ion Painter Bridge"
@@ -86,11 +86,11 @@ LocationName="Torre de Sniper Azul: Lado do Pintor"
 
 [Volume27]
 ; EN: LocationName="Red Sniper Tower: Redeemer Side"
-LocationName="Torre de Sniper Vermelho: Lado do Redentor"
+LocationName="Torre de Sniper Vermelha: Lado do Redentor"
 
 [Volume28]
 ; EN: LocationName="Red Sniper Tower: Painter Side"
-LocationName="Torre de Sniper Vermelho: Lado do Pintor"
+LocationName="Torre de Sniper Vermelha: Lado do Pintor"
 
 [Volume29]
 ; EN: LocationName="Blue Outside"
@@ -106,17 +106,17 @@ LocationName="Lado de Fora Vermelho"
 
 [Volume6]
 ; EN: LocationName="Red Lower Hall B-Side"
-LocationName="Corredor Inferior Vermelho Lado B"
+LocationName="Hall Inferior Vermelho Lado B"
 
 [Volume7]
 ; EN: LocationName="Red Lower Hall A-Side"
-LocationName="Corredor Inferior Vermelho Lado A"
+LocationName="Hall Inferior Vermelho Lado A"
 
 [Volume8]
 ; EN: LocationName="Blue Lower Hall B-Side"
-LocationName="Corredor Inferior Azul Lado B"
+LocationName="Hall Inferior Azul Lado B"
 
 [Volume9]
 ; EN: LocationName="Blue Lower Hall A-Side"
-LocationName="Corredor Inferior Azul Lado A"
+LocationName="Hall Inferior Azul Lado A"
 

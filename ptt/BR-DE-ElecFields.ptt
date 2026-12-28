@@ -6,7 +6,7 @@ Title="Campos Elétricos"
 ; EN: Title="ElecFields"
 Title="Campos Elétricos"
 ; EN: Description="The static towers of the Marakan flow have proven to be one of the most popular venues in the Tournaments since their introduction last season. The true nature of the modern gladiator is revealed as participants butcher their way to victory. Whether competing in CTF or Bombing Run competitions, players must keep one thing in mind at all times as they do battle in the poisonous skies of Purgatory -- It's a long way down."
-Description="As torres estáticas do fluxo Marakan provaram ser um dos locais mais populares nos Torneios desde a sua introdução na última temporada. A verdadeira natureza do gladiador moderno é revelada à medida que os participantes massacraram seu caminho até a vitória. Seja competindo por bandeiras ou competições de bombas, os jogadores devem manter uma coisa em mente o tempo todo enquanto lutam nos céus venenosos do Purgatório -- É uma longa descida."
+Description="As torres estáticas do fluxo Marakan provaram ser um dos locais mais populares nos Torneios desde a sua introdução na última temporada. A verdadeira natureza do gladiador moderno é revelada à medida que os participantes massacram seu caminho até a vitória. Seja competindo por bandeiras ou competições de bombas, os jogadores devem manter uma coisa em mente o tempo todo enquanto lutam nos céus venenosos do Purgatório -- É uma longa descida."
 
 [Volume0]
 ; EN: LocationName="Blue Front"
@@ -26,27 +26,27 @@ LocationName="Rampa da Base Sul Vermelha"
 
 [Volume12]
 ; EN: LocationName="Blue South Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Sul Azul"
+LocationName="Rampa Inferior da Frente Sul Azul"
 
 [Volume13]
 ; EN: LocationName="Red North Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Norte Vermelha"
+LocationName="Rampa Inferior da Frente Norte Vermelha"
 
 [Volume14]
 ; EN: LocationName="Blue South Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Sul Azul"
+LocationName="Rampa Inferior da Frente Sul Azul"
 
 [Volume15]
 ; EN: LocationName="Blue North Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Norte Azul"
+LocationName="Rampa Inferior da Frente Norte Azul"
 
 [Volume16]
 ; EN: LocationName="Red North Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Norte Vermelha"
+LocationName="Rampa Inferior da Frente Norte Vermelha"
 
 [Volume17]
 ; EN: LocationName="Red South Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Sul Vermelha"
+LocationName="Rampa Inferior da Frente Sul Vermelha"
 
 [Volume18]
 ; EN: LocationName="Top Middle Area"
@@ -74,23 +74,23 @@ LocationName="Rampa Superior da Frente Azul"
 
 [Volume23]
 ; EN: LocationName="Red Front Upper Ramp"
-LocationName="Rampa Superior da Fronte Vermelha"
+LocationName="Rampa Superior da Frente Vermelha"
 
 [Volume24]
 ; EN: LocationName="Red Front Upper Ramp"
-LocationName="Rampa Superior da Fronte Vermelha"
+LocationName="Rampa Superior da Frente Vermelha"
 
 [Volume25]
 ; EN: LocationName="Red Front Upper Ramp"
-LocationName="Rampa Superior da Fronte Vermelha"
+LocationName="Rampa Superior da Frente Vermelha"
 
 [Volume26]
 ; EN: LocationName="Red South Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Sul Vermelha"
+LocationName="Rampa Inferior da Frente Sul Vermelha"
 
 [Volume27]
 ; EN: LocationName="Blue North Front Lower Ramp"
-LocationName="Rampa Inferior da Fronte Norte Azul"
+LocationName="Rampa Inferior da Frente Norte Azul"
 
 [Volume28]
 ; EN: LocationName="Blue Base"
@@ -106,7 +106,7 @@ LocationName="Área de Spawn Vermelha"
 
 [Volume4]
 ; EN: LocationName="Red Front"
-LocationName="Fronte Vermelha"
+LocationName="Frente Vermelha"
 
 [Volume5]
 ; EN: LocationName="Blue South Base Ramp"
@@ -122,7 +122,7 @@ LocationName="Base Vermelha"
 
 [Volume8]
 ; EN: LocationName="Red Front"
-LocationName="Fronte Vermelha"
+LocationName="Frente Vermelha"
 
 [Volume9]
 ; EN: LocationName="Blue Front"
@@ -130,5 +130,5 @@ LocationName="Frente Azul"
 
 [ZoneInfo0]
 ; EN: LocationName="Outside"
-LocationName="Lado de fora"
+LocationName="Lado de Fora"
 

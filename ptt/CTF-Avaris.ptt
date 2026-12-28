@@ -18,7 +18,7 @@ LocationName="Pátio Azul"
 
 [ZoneInfo10]
 ; EN: LocationName="Blue Main Hall"
-LocationName="Hall Azul Principal"
+LocationName="Hall Principal Azul"
 
 [ZoneInfo11]
 ; EN: LocationName="Red Right Antechamber"
@@ -50,7 +50,7 @@ LocationName="Entrada Vermelha Esquerda"
 
 [ZoneInfo19]
 ; EN: LocationName="Red Main Hall"
-LocationName="Hall Vermelho Principal"
+LocationName="Hall Principal Vermelho"
 
 [ZoneInfo2]
 ; EN: LocationName="Blue Flag Base"
@@ -90,7 +90,7 @@ LocationName="Pátio Central"
 
 [ZoneInfo3]
 ; EN: LocationName="Central Area"
-LocationName="Area Central"
+LocationName="Área Central"
 
 [ZoneInfo30]
 ; EN: LocationName="Blue Right Entrance"
@@ -98,7 +98,7 @@ LocationName="Entrada Azul Direita"
 
 [ZoneInfo31]
 ; EN: LocationName="Central Area"
-LocationName="Area Central"
+LocationName="Área Central"
 
 [ZoneInfo32]
 ; EN: LocationName="Blue Left Staircase"
@@ -114,7 +114,7 @@ LocationName="Escadaria Esquerda Vermelha"
 
 [ZoneInfo35]
 ; EN: LocationName="Central Area"
-LocationName="Area Central"
+LocationName="Área Central"
 
 [ZoneInfo36]
 ; EN: LocationName="Red Right Staircase"
@@ -194,11 +194,11 @@ LocationName="Lado Direito Azul"
 
 [ZoneInfo56]
 ; EN: LocationName="Central Area"
-LocationName="Area Central"
+LocationName="Área Central"
 
 [ZoneInfo57]
 ; EN: LocationName="Central Area"
-LocationName="Area Central"
+LocationName="Área Central"
 
 [ZoneInfo59]
 ; EN: LocationName="Red Right Side"

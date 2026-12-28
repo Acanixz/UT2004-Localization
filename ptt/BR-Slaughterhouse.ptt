@@ -76,7 +76,7 @@ LocationName="Corredor da Serra Vermelha"
 
 [ZoneInfo23]
 ; EN: LocationName="Blue Courtyard"
-LocationName="Praça Azul"
+LocationName="Pátio Azul"
 
 [ZoneInfo24]
 ; EN: LocationName="OOoh, he's dead in the Red"
@@ -84,7 +84,7 @@ LocationName="OOoh, ele acabou no Vermelho"
 
 [ZoneInfo25]
 ; EN: LocationName="Blue Courtyard"
-LocationName="Praça Azul"
+LocationName="Pátio Azul"
 
 [ZoneInfo26]
 ; EN: LocationName="Blue Main Hall"
@@ -116,7 +116,7 @@ LocationName="Cano Vermelho"
 
 [ZoneInfo36]
 ; EN: LocationName="Red Courtyard"
-LocationName="Praça Vermelha"
+LocationName="Pátio Vermelho"
 
 [ZoneInfo37]
 ; EN: LocationName="Blue Pipe"
@@ -140,11 +140,11 @@ LocationName="Corredor Traseiro Azul"
 
 [ZoneInfo7]
 ; EN: LocationName="Bomb Courtyard"
-LocationName="Praça da Bomba"
+LocationName="Pátio da Bomba"
 
 [ZoneInfo8]
 ; EN: LocationName="Red Courtyard"
-LocationName="Praça Vermelha"
+LocationName="Pátio Vermelho"
 
 [ZoneInfo9]
 ; EN: LocationName="Red Freezer"

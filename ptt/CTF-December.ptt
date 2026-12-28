@@ -1,176 +1,176 @@
 ﻿[LevelInfo0]
 ; EN: Title="December"
-Title="December"
+Title="Dezembro"
 
 [LevelSummary]
 ; EN: Title="December"
-Title="December"
+Title="Dezembro"
 
 [ZoneInfo0]
 ; EN: LocationName="Blue Lower Access"
-LocationName="Blue Lower Access"
+LocationName="Acesso Inferior Azul"
 
 [ZoneInfo1]
 ; EN: LocationName="Blue Platform"
-LocationName="Blue Platform"
+LocationName="Plataforma Azul"
 
 [ZoneInfo10]
 ; EN: LocationName="Red Pipe Exit"
-LocationName="Red Pipe Exit"
+LocationName="Saída do Cano Vermelho"
 
 [ZoneInfo11]
 ; EN: LocationName="Red Flag Access"
-LocationName="Red Flag Access"
+LocationName="Acesso à Bandeira Vermelha"
 
 [ZoneInfo12]
 ; EN: LocationName="Red Doors (Right)"
-LocationName="Red Doors (Right)"
+LocationName="Portas Vermelhas (Direita)"
 
 [ZoneInfo13]
 ; EN: LocationName="Red Lift 2"
-LocationName="Red Lift 2"
+LocationName="Elevador Vermelho 2"
 
 [ZoneInfo14]
 ; EN: LocationName="Blue Bunker Support Chamber"
-LocationName="Blue Bunker Support Chamber"
+LocationName="Câmara de Suporte do Bunker Azul"
 
 [ZoneInfo16]
 ; EN: LocationName="Red Flag Base"
-LocationName="Red Flag Base"
+LocationName="Base da Bandeira Vermelha"
 
 [ZoneInfo17]
 ; EN: LocationName="Red Upper Flag Base"
-LocationName="Red Upper Flag Base"
+LocationName="Base Superior da Bandeira Vermelha"
 
 [ZoneInfo18]
 ; EN: LocationName="Blue Entrance Hall"
-LocationName="Blue Entrance Hall"
+LocationName="Hall de Entrada Azul"
 
 [ZoneInfo19]
 ; EN: LocationName="Blue Entrance Stairs"
-LocationName="Blue Entrance Stairs"
+LocationName="Escadas de Entrada Azul"
 
 [ZoneInfo20]
 ; EN: LocationName="Blue Foyer"
-LocationName="Blue Foyer"
+LocationName="Átrio Azul"
 
 [ZoneInfo21]
 ; EN: LocationName="Red Lower Access"
-LocationName="Red Lower Access"
+LocationName="Acesso Inferior Vermelho"
 
 [ZoneInfo22]
 ; EN: LocationName="Blue Junction"
-LocationName="Blue Junction"
+LocationName="Junção Azul"
 
 [ZoneInfo23]
 ; EN: LocationName="Blue Access Hall"
-LocationName="Blue Access Hall"
+LocationName="Hall de Acesso Azul"
 
 [ZoneInfo24]
 ; EN: LocationName="Blue Doors (Left)"
-LocationName="Blue Doors (Left)"
+LocationName="Portas Azuis (Esquerda)"
 
 [ZoneInfo25]
 ; EN: LocationName="Blue Pipe Exit"
-LocationName="Blue Pipe Exit"
+LocationName="Saída do Cano Azul"
 
 [ZoneInfo26]
 ; EN: LocationName="Blue Flag Access"
-LocationName="Blue Flag Access"
+LocationName="Acesso à Bandeira Azul"
 
 [ZoneInfo27]
 ; EN: LocationName="Red Entrance Hall"
-LocationName="Red Entrance Hall"
+LocationName="Hall de Entrada Vermelho"
 
 [ZoneInfo28]
 ; EN: LocationName="Blue Doors (Right)"
-LocationName="Blue Doors (Right)"
+LocationName="Portas Azuis (Direita)"
 
 [ZoneInfo29]
 ; EN: LocationName="Blue Lift 2"
-LocationName="Blue Lift 2"
+LocationName="Elevador Azul 2"
 
 [ZoneInfo3]
 ; EN: LocationName="Red Entrance Stairs"
-LocationName="Red Entrance Stairs"
+LocationName="Escadas de Entrada Vermelha"
 
 [ZoneInfo31]
 ; EN: LocationName="Blue Flag Base"
-LocationName="Blue Flag Base"
+LocationName="Base da Bandeira Azul"
 
 [ZoneInfo32]
 ; EN: LocationName="Blue Upper Flag Base"
-LocationName="Blue Upper Flag Base"
+LocationName="Base Superior da Bandeira Azul"
 
 [ZoneInfo34]
 ; EN: LocationName="Blue Bunker"
-LocationName="Blue Bunker"
+LocationName="Bunker Azul"
 
 [ZoneInfo35]
 ; EN: LocationName="Blue Bunker"
-LocationName="Blue Bunker"
+LocationName="Bunker Azul"
 
 [ZoneInfo36]
 ; EN: LocationName="Red Lower Hallway"
-LocationName="Red Lower Hallway"
+LocationName="Corredor Inferior Vermelho"
 
 [ZoneInfo38]
 ; EN: LocationName="Docks"
-LocationName="Docks"
+LocationName="Docas"
 
 [ZoneInfo39]
 ; EN: LocationName="Red Lift Room"
-LocationName="Red Lift Room"
+LocationName="Sala do Elevador Vermelho"
 
 [ZoneInfo4]
 ; EN: LocationName="Red Foyer"
-LocationName="Red Foyer"
+LocationName="Átrio Vermelho"
 
 [ZoneInfo40]
 ; EN: LocationName="Blue Lower Hallway"
-LocationName="Blue Lower Hallway"
+LocationName="Corredor Inferior Azul"
 
 [ZoneInfo41]
 ; EN: LocationName="Red Aux. Hall"
-LocationName="Red Aux. Hall"
+LocationName="Hall Aux. Vermelho"
 
 [ZoneInfo42]
 ; EN: LocationName="Blue Lift Room"
-LocationName="Blue Lift Room"
+LocationName="Sala do Elevador Azul"
 
 [ZoneInfo43]
 ; EN: LocationName="Blue Aux. Hall"
-LocationName="Blue Aux. Hall"
+LocationName="Hall Aux. Azul"
 
 [ZoneInfo44]
 ; EN: LocationName="Red Lift 1"
-LocationName="Red Lift 1"
+LocationName="Elevador Vermelho 1"
 
 [ZoneInfo45]
 ; EN: LocationName="Blue Lift 1"
-LocationName="Blue Lift 1"
+LocationName="Elevador Azul 1"
 
 [ZoneInfo46]
 ; EN: LocationName="Red Bunker"
-LocationName="Red Bunker"
+LocationName="Bunker Vermelho"
 
 [ZoneInfo47]
 ; EN: LocationName="Red Bunker Support Chamber"
-LocationName="Red Bunker Support Chamber"
+LocationName="Câmara de Suporte do Bunker Vermelho"
 
 [ZoneInfo5]
 ; EN: LocationName="Red Platform"
-LocationName="Red Platform"
+LocationName="Plataforma Vermelha"
 
 [ZoneInfo6]
 ; EN: LocationName="Red Junction"
-LocationName="Red Junction"
+LocationName="Junção Vermelha"
 
 [ZoneInfo7]
 ; EN: LocationName="Red Doors (Left)"
-LocationName="Red Doors (Left)"
+LocationName="Portas Vermelhas (Esquerda)"
 
 [ZoneInfo8]
 ; EN: LocationName="Red Access Hall"
-LocationName="Red Access Hall"
+LocationName="Hall de Acesso Vermelho"
 

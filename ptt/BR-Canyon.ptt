@@ -10,35 +10,35 @@ Description="Um combate sangrento e brutal ao ar livre - tem algo melhor que iss
 
 [Volume1]
 ; EN: LocationName="Blue Sniper Roost"
-LocationName="Posto de Sniper AZUL"
+LocationName="Posto de Sniper Azul"
 
 [Volume2]
 ; EN: LocationName="Blue Bomb Goal"
-LocationName="Sala de Bombas AZUL"
+LocationName="Sala de Bombas Azul"
 
 [Volume3]
 ; EN: LocationName="Blue South Spawn Pool"
-LocationName="Sala de Spawn do Sul AZUL"
+LocationName="Sala de Spawn do Sul Azul"
 
 [Volume4]
 ; EN: LocationName="Blue North Spawn Pool"
-LocationName="Sala de Spawn do Norte AZUL"
+LocationName="Sala de Spawn do Norte Azul"
 
 [Volume6]
 ; EN: LocationName="Red Sniper Roost"
-LocationName="Posto de Sniper VERMELHO"
+LocationName="Posto de Sniper Vermelho"
 
 [Volume7]
 ; EN: LocationName="Red North Spawn Pool"
-LocationName="Sala de Spawn do Norte VERMELHO"
+LocationName="Sala de Spawn do Norte Vermelho"
 
 [Volume8]
 ; EN: LocationName="Red South Spawn Pool"
-LocationName="Sala de Spawn do Sul VERMELHO"
+LocationName="Sala de Spawn do Sul Vermelho"
 
 [Volume9]
 ; EN: LocationName="Red Bomb Goal"
-LocationName="Sala de Bombas VERMELHA"
+LocationName="Sala de Bombas Vermelha"
 
 [WaterVolume0]
 ; EN: LocationName="With the Fishes"
@@ -46,5 +46,5 @@ LocationName="Com os Peixes"
 
 [ZoneInfo1]
 ; EN: LocationName="Outside"
-LocationName="Lado de fora"
+LocationName="Lado de Fora"
 

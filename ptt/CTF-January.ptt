@@ -1,126 +1,126 @@
 ﻿[LevelInfo0]
 ; EN: Title="January"
-Title="January"
+Title="Janeiro"
 
 [LevelSummary]
 ; EN: Title="January"
-Title="January"
+Title="Janeiro"
 ; EN: Description="After a somewhat failed renovation attempt, the Liandri Corporation authorized the restructuring and repair of facility 32356.  Nearly 2 years later, the gates are open.  Welcome to facility 32356-a code-named January!"
-Description="After a somewhat failed renovation attempt, the Liandri Corporation authorized the restructuring and repair of facility 32356.  Nearly 2 years later, the gates are open.  Welcome to facility 32356-a code-named January!"
+Description="Após uma tentativa de renovação fracassada, a Corporação Liandri autorizou a reestruturação e reparo da instalação 32356. Quase 2 anos depois, os portões estão abertos. Boas-vindas à instalação 32356 - com o codinome Janeiro!"
 
 [ZoneInfo0]
 ; EN: LocationName="Blue Entrance Hall"
-LocationName="Blue Entrance Hall"
+LocationName="Hall de Entrada Azul"
 
 [ZoneInfo10]
 ; EN: LocationName="Blue Pipe Exit"
-LocationName="Blue Pipe Exit"
+LocationName="Saída do Cano Azul"
 
 [ZoneInfo11]
 ; EN: LocationName="Blue Flag Access"
-LocationName="Blue Flag Access"
+LocationName="Acesso à Bandeira Azul"
 
 [ZoneInfo12]
 ; EN: LocationName="Red Entrance Hall"
-LocationName="Red Entrance Hall"
+LocationName="Hall de Entrada Vermelho"
 
 [ZoneInfo14]
 ; EN: LocationName="Red Entrance Stairs"
-LocationName="Red Entrance Stairs"
+LocationName="Escadas de Entrada Vermelha"
 
 [ZoneInfo15]
 ; EN: LocationName="Red Foyer"
-LocationName="Red Foyer"
+LocationName="Átrio Vermelho"
 
 [ZoneInfo16]
 ; EN: LocationName="Blue Flag Base"
-LocationName="Blue Flag Base"
+LocationName="Base da Bandeira Azul"
 
 [ZoneInfo17]
 ; EN: LocationName="Blue Upper Flag Base"
-LocationName="Blue Upper Flag Base"
+LocationName="Base Superior da Bandeira Azul"
 
 [ZoneInfo18]
 ; EN: LocationName="Red Platform"
-LocationName="Red Platform"
+LocationName="Plataforma Vermelha"
 
 [ZoneInfo19]
 ; EN: LocationName="Red Doors (Left)"
-LocationName="Red Doors (Left)"
+LocationName="Portas Vermelhas (Esquerda)"
 
 [ZoneInfo2]
 ; EN: LocationName="Blue Platform"
-LocationName="Blue Platform"
+LocationName="Plataforma Azul"
 
 [ZoneInfo20]
 ; EN: LocationName="Red Access Hall"
-LocationName="Red Access Hall"
+LocationName="Hall de Acesso Vermelho"
 
 [ZoneInfo21]
 ; EN: LocationName="Red Pipe Exit"
-LocationName="Red Pipe Exit"
+LocationName="Saída do Cano Vermelho"
 
 [ZoneInfo22]
 ; EN: LocationName="Red Flag Access"
-LocationName="Red Flag Access"
+LocationName="Acesso à Bandeira Vermelha"
 
 [ZoneInfo23]
 ; EN: LocationName="Red Bunker"
-LocationName="Red Bunker"
+LocationName="Bunker Vermelho"
 
 [ZoneInfo24]
 ; EN: LocationName="Red Flag Base"
-LocationName="Red Flag Base"
+LocationName="Base da Bandeira Vermelha"
 
 [ZoneInfo25]
 ; EN: LocationName="Red Upper Flag Base"
-LocationName="Red Upper Flag Base"
+LocationName="Base Superior da Bandeira Vermelha"
 
 [ZoneInfo26]
 ; EN: LocationName="Red Junction"
-LocationName="Red Junction"
+LocationName="Junção Vermelha"
 
 [ZoneInfo27]
 ; EN: LocationName="Blue Entrance Hall"
-LocationName="Blue Entrance Hall"
+LocationName="Hall de Entrada Azul"
 
 [ZoneInfo29]
 ; EN: LocationName="Red Upper Flag Base"
-LocationName="Red Upper Flag Base"
+LocationName="Base Superior da Bandeira Vermelha"
 
 [ZoneInfo3]
 ; EN: LocationName="Blue Entrance Stairs"
-LocationName="Blue Entrance Stairs"
+LocationName="Escadas de Entrada Azul"
 
 [ZoneInfo30]
 ; EN: LocationName="Red Entrance Hall"
-LocationName="Red Entrance Hall"
+LocationName="Hall de Entrada Vermelho"
 
 [ZoneInfo31]
 ; EN: LocationName="Middle"
-LocationName="Middle"
+LocationName="Meio"
 
 [ZoneInfo4]
 ; EN: LocationName="Blue Foyer"
-LocationName="Blue Foyer"
+LocationName="Átrio Azul"
 
 [ZoneInfo46]
 ; EN: LocationName="Blue Bunker"
-LocationName="Blue Bunker"
+LocationName="Bunker Azul"
 
 [ZoneInfo6]
 ; EN: LocationName="Blue Junction"
-LocationName="Blue Junction"
+LocationName="Junção Azul"
 
 [ZoneInfo7]
 ; EN: LocationName="Blue Doors (Left)"
-LocationName="Blue Doors (Left)"
+LocationName="Portas Azuis (Esquerda)"
 
 [ZoneInfo8]
 ; EN: LocationName="Blue Access Hall"
-LocationName="Blue Access Hall"
+LocationName="Hall de Acesso Azul"
 
 [ZoneInfo9]
 ; EN: LocationName="Blue Upper Flag Base"
-LocationName="Blue Upper Flag Base"
+LocationName="Base Superior da Bandeira Azul"
 

@@ -1,102 +1,102 @@
 ﻿[LevelInfo0]
 ; EN: Title="Face Classic"
-Title="Face Classic"
+Title="Conflito entre Mundos Clássico"
 
 [LevelInfo13]
 ; EN: Title="Facing Worlds"
-Title="Facing Worlds"
+Title="Conflito entre Mundos"
 
 [LevelSummary]
 ; EN: Title="Face Classic"
-Title="Face Classic"
+Title="Conflito entre Mundos Clássico"
 ; EN: Description="This island-asteroid and its two towers have proven to be a perfect setting for Tournament CTF matches, so face your enemy and let the games begin!"
-Description="This island-asteroid and its two towers have proven to be a perfect setting for Tournament CTF matches, so face your enemy and let the games begin!"
+Description="Esta ilha-asteroide e suas duas torres provaram ser um cenário perfeito para partidas de CTF do Torneio, então enfrente seu inimigo e que os jogos comecem!"
 
 [Volume0]
 ; EN: LocationName="Blue Base Lower Sniper Loft"
-LocationName="Blue Base Lower Sniper Loft"
+LocationName="Galeria Inferior da Base de Sniper Azul"
 
 [Volume1]
 ; EN: LocationName="Blue Base Top Sniper Ledge"
-LocationName="Blue Base Top Sniper Ledge"
+LocationName="Parapeito Superior da Base de Sniper Azul"
 
 [Volume2]
 ; EN: LocationName="Red Base Top Sniper Ledge"
-LocationName="Red Base Top Sniper Ledge"
+LocationName="Parapeito Superior da Base de Sniper Vermelha"
 
 [Volume3]
 ; EN: LocationName="Red Base Lower Sniper Loft"
-LocationName="Red Base Lower Sniper Loft"
+LocationName="Galeria Inferior da Base de Sniper Vermelha"
 
 [Volume4]
 ; EN: LocationName="Central Open Ground"
-LocationName="Central Open Ground"
+LocationName="Área Aberta Central"
 
 [ZoneInfo0]
 ; EN: LocationName="Red Base Lower Level"
-LocationName="Red Base Lower Level"
+LocationName="Nível Inferior da Base Vermelha"
 
 [ZoneInfo1]
 ; EN: LocationName="Red Base Top Sniper Ledge"
-LocationName="Red Base Top Sniper Ledge"
+LocationName="Parapeito Superior da Base de Sniper Vermelha"
 
 [ZoneInfo10]
 ; EN: LocationName="Blue Side Open Ground"
-LocationName="Blue Side Open Ground"
+LocationName="Área Aberta do Lado Azul"
 
 [ZoneInfo18]
 ; EN: LocationName="Blue Base Lower Level"
-LocationName="Blue Base Lower Level"
+LocationName="Nível Inferior da Base Azul"
 
 [ZoneInfo19]
 ; EN: LocationName="Blue Base Top Sniper Ledge"
-LocationName="Blue Base Top Sniper Ledge"
+LocationName="Parapeito Superior da Base de Sniper Azul"
 
 [ZoneInfo2]
 ; EN: LocationName="Red Base Lower Sniper Loft"
-LocationName="Red Base Lower Sniper Loft"
+LocationName="Galeria Inferior da Base de Sniper Vermelha"
 
 [ZoneInfo20]
 ; EN: LocationName="Blue Base Lower Sniper Loft"
-LocationName="Blue Base Lower Sniper Loft"
+LocationName="Galeria Inferior da Base de Sniper Azul"
 
 [ZoneInfo21]
 ; EN: LocationName="Blue Base Redeemer Loft"
-LocationName="Blue Base Redeemer Loft"
+LocationName="Galeria da Base de Redentor Azul"
 
 [ZoneInfo22]
 ; EN: LocationName="Blue Base Entrance"
-LocationName="Blue Base Entrance"
+LocationName="Entrada da Base Azul"
 
 [ZoneInfo24]
 ; EN: LocationName="Blue Base Lower Level"
-LocationName="Blue Base Lower Level"
+LocationName="Nível Inferior da Base Azul"
 
 [ZoneInfo25]
 ; EN: LocationName="Blue Base Lower Level"
-LocationName="Blue Base Lower Level"
+LocationName="Nível Inferior da Base Azul"
 
 [ZoneInfo3]
 ; EN: LocationName="Red Base Redeemer Loft"
-LocationName="Red Base Redeemer Loft"
+LocationName="Galeria da Base de Redentor Vermelha"
 
 [ZoneInfo4]
 ; EN: LocationName="Red Base Entrance"
-LocationName="Red Base Entrance"
+LocationName="Entrada da Base Vermelha"
 
 [ZoneInfo6]
 ; EN: LocationName="Red Base Lower Level"
-LocationName="Red Base Lower Level"
+LocationName="Nível Inferior da Base Vermelha"
 
 [ZoneInfo7]
 ; EN: LocationName="Red Base Lower Level"
-LocationName="Red Base Lower Level"
+LocationName="Nível Inferior da Base Vermelha"
 
 [ZoneInfo8]
 ; EN: LocationName="Red Base Lower Level"
-LocationName="Red Base Lower Level"
+LocationName="Nível Inferior da Base Vermelha"
 
 [ZoneInfo9]
 ; EN: LocationName="Red Side Open Ground"
-LocationName="Red Side Open Ground"
+LocationName="Área Aberta do Lado Vermelho"
 

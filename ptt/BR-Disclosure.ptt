@@ -8,15 +8,15 @@ Title="Revelação"
 
 [ZoneInfo0]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo1]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo2]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo3]
 ; EN: LocationName="Behind Fan"
@@ -24,15 +24,15 @@ LocationName="Atrás do Ventilador"
 
 [ZoneInfo33]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo34]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo35]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo36]
 ; EN: LocationName="Behind Fan"
@@ -52,7 +52,7 @@ LocationName="Hall de Sniper Vermelho"
 
 [ZoneInfo4]
 ; EN: LocationName="Blue respawn hall"
-LocationName="Hall de respawn Azul"
+LocationName="Hall de Respawn Azul"
 
 [ZoneInfo40]
 ; EN: LocationName="Red snipers nest"
@@ -64,7 +64,7 @@ LocationName="Sala da Bomba"
 
 [ZoneInfo42]
 ; EN: LocationName="Middle over bomb room"
-LocationName="Meio sobre a sala da bomba"
+LocationName="Meio sobre a Sala da Bomba"
 
 [ZoneInfo43]
 ; EN: LocationName="Back hallway"
@@ -72,141 +72,141 @@ LocationName="Corredor de trás"
 
 [ZoneInfo44]
 ; EN: LocationName="Back hallway blue side"
-LocationName="Corredor de trás lado azul"
+LocationName="Corredor de Trás Lado Azul"
 
 [ZoneInfo45]
 ; EN: LocationName="Back hallway red side"
-LocationName="Corredor de trás lado vermelho"
+LocationName="Corredor de Trás Lado Vermelho"
 
 [ZoneInfo46]
 ; EN: LocationName="Red minigun room"
-LocationName="Sala da minigun vermelha"
+LocationName="Sala da Minigun Vermelha"
 
 [ZoneInfo47]
 ; EN: LocationName="Red Bomb goal hallway"
-LocationName="Corredor do gol da bomba vermelha"
+LocationName="Corredor do gol da Bomba Vermelha"
 
 [ZoneInfo48]
 ; EN: LocationName="Red Bomb goal hallway"
-LocationName="Corredor do gol da bomba vermelha"
+LocationName="Corredor do gol da Bomba Vermelha"
 
 [ZoneInfo49]
 ; EN: LocationName="Red bomb goal room"
-LocationName="Sala do gol da bomba vermelha"
+LocationName="Sala do gol da Bomba Vermelha"
 
 [ZoneInfo5]
 ; EN: LocationName="Blue respawn hall"
-LocationName="Hall de respawn Azul"
+LocationName="Hall de Respawn Azul"
 
 [ZoneInfo50]
 ; EN: LocationName="Red bomb goal hallway"
-LocationName="Corredor do gol da bomba vermelha"
+LocationName="Corredor do gol da Bomba Vermelha"
 
 [ZoneInfo51]
 ; EN: LocationName="Red bomb goal hallway"
-LocationName="Corredor do gol da bomba vermelha"
+LocationName="Corredor do gol da Bomba Vermelha"
 
 [ZoneInfo52]
 ; EN: LocationName="Red bomb goal hallway"
-LocationName="Corredor do gol da bomba vermelha"
+LocationName="Corredor do gol da Bomba Vermelha"
 
 [ZoneInfo53]
 ; EN: LocationName="Blue bomb goal hallway"
-LocationName="Corredor do gol da bomba azul"
+LocationName="Corredor do gol da Bomba Azul"
 
 [ZoneInfo54]
 ; EN: LocationName="Blue bomb goal hallway"
-LocationName="Corredor do gol da bomba azul"
+LocationName="Corredor do gol da Bomba Azul"
 
 [ZoneInfo55]
 ; EN: LocationName="Blue bomb goal hallway"
-LocationName="Corredor do gol da bomba azul"
+LocationName="Corredor do gol da Bomba Azul"
 
 [ZoneInfo56]
 ; EN: LocationName="Blue bomb goal hallway"
-LocationName="Corredor do gol da bomba azul"
+LocationName="Corredor do gol da Bomba Azul"
 
 [ZoneInfo57]
 ; EN: LocationName="Blue bomb goal hallway"
-LocationName="Corredor do gol da bomba azul"
+LocationName="Corredor do gol da Bomba Azul"
 
 [ZoneInfo58]
 ; EN: LocationName="Blue bomb goal room"
-LocationName="Sala do gol da bomba azul"
+LocationName="Sala do gol da Bomba Azul"
 
 [ZoneInfo59]
 ; EN: LocationName="Blue minigun room"
-LocationName="Sala da minigun azul"
+LocationName="Sala da Minigun Azul"
 
 [ZoneInfo6]
 ; EN: LocationName="Red respawn hall"
-LocationName="Hall de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 
 [ZoneInfo60]
 ; EN: LocationName="Blue respawn room"
-LocationName="Sala de respawn Azul"
+LocationName="Sala de Respawn Azul"
 
 [ZoneInfo61]
 ; EN: LocationName="Blue respawn hallway"
-LocationName="Corredor de respawn Azul"
+LocationName="Corredor de Respawn Azul"
 
 [ZoneInfo62]
 ; EN: LocationName="Blue respawn hallway"
-LocationName="Corredor de respawn Azul"
+LocationName="Corredor de Respawn Azul"
 
 [ZoneInfo63]
 ; EN: LocationName="Blue respawn hallway"
-LocationName="Corredor de respawn Azul"
+LocationName="Corredor de Respawn Azul"
 
 [ZoneInfo64]
 ; EN: LocationName="Blue respawn hallway"
-LocationName="Corredor de respawn Azul"
+LocationName="Corredor de Respawn Azul"
 
 [ZoneInfo65]
 ; EN: LocationName="Blue sniper hallway"
-LocationName="Corredor de snipers Azul"
+LocationName="Corredor de Snipers Azul"
 
 [ZoneInfo66]
 ; EN: LocationName="Blue sniper hallway"
-LocationName="Corredor de snipers Azul"
+LocationName="Corredor de Snipers Azul"
 
 [ZoneInfo67]
 ; EN: LocationName="Blue sniper hallway"
-LocationName="Corredor de snipers Azul"
+LocationName="Corredor de Snipers Azul"
 
 [ZoneInfo68]
 ; EN: LocationName="Blue snipers nest"
-LocationName="Ninho de snipers Azul"
+LocationName="Ninho de Snipers Azul"
 
 [ZoneInfo69]
 ; EN: LocationName="Blue respawn hallway"
-LocationName="Corredor de respawn Azul"
+LocationName="Corredor de Respawn Azul"
 
 [ZoneInfo70]
 ; EN: LocationName="Blue rocket launcher hallway"
-LocationName="Corredor do lançador de foguetes Azul"
+LocationName="Corredor do Lançador de Foguetes Azul"
 
 [ZoneInfo71]
 ; EN: LocationName="Blue rocket launcher hallway"
-LocationName="Corredor do lançador de foguetes Azul"
+LocationName="Corredor do Lançador de Foguetes Azul"
 
 [ZoneInfo72]
 ; EN: LocationName="Blue rocket launcher hallway"
-LocationName="Corredor do lançador de foguetes Azul"
+LocationName="Corredor do Lançador de Foguetes Azul"
 
 [ZoneInfo73]
 ; EN: LocationName="Red rocket launcher hallway"
-LocationName="Corredor do lançador de foguetes Vermelho"
+LocationName="Corredor do Lançador de Foguetes Vermelho"
 
 [ZoneInfo74]
 ; EN: LocationName="Red rocket launcher hallway"
-LocationName="Corredor do lançador de foguetes Vermelho"
+LocationName="Corredor do Lançador de Foguetes Vermelho"
 
 [ZoneInfo75]
 ; EN: LocationName="Red rocket launcher hallway"
-LocationName="Corredor do lançador de foguetes Vermelho"
+LocationName="Corredor do Lançador de Foguetes Vermelho"
 
 [ZoneInfo76]
 ; EN: LocationName="Red respawn hall"
-LocationName="Corredor de respawn Vermelho"
+LocationName="Hall de Respawn Vermelho"
 

@@ -1,88 +1,88 @@
 ﻿[LevelInfo0]
 ; EN: Title="Grendelkeep"
-Title="Grendelkeep"
+Title="Fortaleza de Grendel"
 
 [LevelInfo12]
 ; EN: Title="Grendelkeep"
-Title="Grendelkeep"
+Title="Fortaleza de Grendel"
 
 [LevelInfo6]
 ; EN: Title="Grendelkeep"
-Title="Grendelkeep"
+Title="Fortaleza de Grendel"
 
 [LevelSummary]
 ; EN: Title="Grendelkeep"
-Title="Grendelkeep"
+Title="Fortaleza de Grendel"
 ; EN: Description="Prieth Callas was a hard, cruel man, fond of torturing his enemies before sending them to their deaths. He raised creatures of great size and ferocity, setting them against his prisoners in arenas of his own creation. Grendelkeep is the last of his diabolical constructions, left to fall into ruin after Callas was dragged from the battlements by his own men and fed to the creatures he bred in the dark kennels below. The rain has washed away the blood, but the evil that bred here has left a much deeper stain."
-Description="Prieth Callas was a hard, cruel man, fond of torturing his enemies before sending them to their deaths. He raised creatures of great size and ferocity, setting them against his prisoners in arenas of his own creation. Grendelkeep is the last of his diabolical constructions, left to fall into ruin after Callas was dragged from the battlements by his own men and fed to the creatures he bred in the dark kennels below. The rain has washed away the blood, but the evil that bred here has left a much deeper stain."
+Description="Prieth Callas era um homem duro e cruel, que gostava de torturar seus inimigos antes de enviá-los para a morte. Criava criaturas de grande tamanho e ferocidade, colocando-as contra seus prisioneiros em arenas de sua própria criação. A Fortaleza de Grendel é a última de suas construções diabólicas, deixada para cair em ruínas depois que Callas foi arrastado do alto da muralha por seus próprios homens e servido às criaturas que ele criou nos canis escuros abaixo. A chuva lavou o sangue, mas o mal que se criou aqui deixou uma mancha muito mais profunda."
 
 [ZoneInfo0]
 ; EN: LocationName="BLUE Main Room"
-LocationName="BLUE Main Room"
+LocationName="Sala Principal Azul"
 
 [ZoneInfo1]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo10]
 ; EN: LocationName="Center"
-LocationName="Center"
+LocationName="Centro"
 
 [ZoneInfo11]
 ; EN: LocationName="BLUE Main Hall"
-LocationName="BLUE Main Hall"
+LocationName="Hall Principal Azul"
 
 [ZoneInfo12]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo13]
 ; EN: LocationName="BLUE Lower Flak Hall"
-LocationName="BLUE Lower Flak Hall"
+LocationName="Hall Inferior do Flak Azul"
 
 [ZoneInfo14]
 ; EN: LocationName="BLUE Lower Hall"
-LocationName="BLUE Lower Hall"
+LocationName="Hall Inferior Azul"
 
 [ZoneInfo2]
 ; EN: LocationName="BLUE Base"
-LocationName="BLUE Base"
+LocationName="Base Azul"
 
 [ZoneInfo28]
 ; EN: LocationName="BLUE Spawn"
-LocationName="BLUE Spawn"
+LocationName="Spawn Azul"
 
 [ZoneInfo3]
 ; EN: LocationName="BLUE Spawn"
-LocationName="BLUE Spawn"
+LocationName="Spawn Azul"
 
 [ZoneInfo30]
 ; EN: LocationName="BLUE Main Room"
-LocationName="BLUE Main Room"
+LocationName="Sala Principal Azul"
 
 [ZoneInfo31]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo32]
 ; EN: LocationName="Great Room Hall"
-LocationName="Great Room Hall"
+LocationName="Hall da Grande Sala"
 
 [ZoneInfo33]
 ; EN: LocationName="Great Amp Hall"
-LocationName="Great Amp Hall"
+LocationName="Grande Hall do Dano Duplo"
 
 [ZoneInfo34]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Upper Rocket Hall"
+LocationName="Hall Superior do Foguete"
 
 [ZoneInfo35]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Upper Rocket Hall"
+LocationName="Hall Superior do Foguete"
 
 [ZoneInfo36]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Upper Rocket Hall"
+LocationName="Hall Superior do Foguete"
 
 [ZoneInfo37]
 ; EN: LocationName="Mini Hall"
@@ -94,127 +94,127 @@ LocationName="Mini Hall"
 
 [ZoneInfo39]
 ; EN: LocationName="Great Tower"
-LocationName="Great Tower"
+LocationName="Grande Torre"
 
 [ZoneInfo4]
 ; EN: LocationName="BLUE Main Room"
-LocationName="BLUE Main Room"
+LocationName="Sala Principal Azul"
 
 [ZoneInfo40]
 ; EN: LocationName="Sniper Nest"
-LocationName="Sniper Nest"
+LocationName="Ninho do Sniper"
 
 [ZoneInfo41]
 ; EN: LocationName="Great Room Hall"
-LocationName="Great Room Hall"
+LocationName="Hall da Grande Sala"
 
 [ZoneInfo42]
 ; EN: LocationName="Lower Flak Hall"
-LocationName="Lower Flak Hall"
+LocationName="Hall Inferior do Flak"
 
 [ZoneInfo43]
 ; EN: LocationName="Great Room Hall"
-LocationName="Great Room Hall"
+LocationName="Hall da Grande Sala"
 
 [ZoneInfo44]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo45]
 ; EN: LocationName="RED Lower Flak Hall"
-LocationName="RED Lower Flak Hall"
+LocationName="Hall Inferior do Flak Vermelho"
 
 [ZoneInfo47]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo48]
 ; EN: LocationName="Great Room Hall"
-LocationName="Great Room Hall"
+LocationName="Hall da Grande Sala"
 
 [ZoneInfo49]
 ; EN: LocationName="Great Amp Hall"
-LocationName="Great Amp Hall"
+LocationName="Grande Hall do Dano Duplo"
 
 [ZoneInfo5]
 ; EN: LocationName="BLUE Spawn"
-LocationName="BLUE Spawn"
+LocationName="Spawn Azul"
 
 [ZoneInfo50]
 ; EN: LocationName="RED Main Room"
-LocationName="RED Main Room"
+LocationName="Sala Principal Vermelha"
 
 [ZoneInfo51]
 ; EN: LocationName="RED Main Room"
-LocationName="RED Main Room"
+LocationName="Sala Principal Vermelha"
 
 [ZoneInfo52]
 ; EN: LocationName="RED BASE"
-LocationName="RED BASE"
+LocationName="Base Vermelha"
 
 [ZoneInfo53]
 ; EN: LocationName="RED Spawn"
-LocationName="RED Spawn"
+LocationName="Spawn Vermelho"
 
 [ZoneInfo54]
 ; EN: LocationName="RED Spawn"
-LocationName="RED Spawn"
+LocationName="Spawn Vermelho"
 
 [ZoneInfo55]
 ; EN: LocationName="RED Spawn"
-LocationName="RED Spawn"
+LocationName="Spawn Vermelho"
 
 [ZoneInfo56]
 ; EN: LocationName="RED Sniper Hall"
-LocationName="RED Sniper Hall"
+LocationName="Hall do Sniper Vermelho"
 
 [ZoneInfo57]
 ; EN: LocationName="RED Sniper Hall"
-LocationName="RED Sniper Hall"
+LocationName="Hall do Sniper Vermelho"
 
 [ZoneInfo58]
 ; EN: LocationName="RED round stairs"
-LocationName="RED round stairs"
+LocationName="Escadas Circulares Vermelhas"
 
 [ZoneInfo59]
 ; EN: LocationName="Center"
-LocationName="Center"
+LocationName="Centro"
 
 [ZoneInfo6]
 ; EN: LocationName="BLUE Sniper Hall"
-LocationName="BLUE Sniper Hall"
+LocationName="Hall do Sniper Azul"
 
 [ZoneInfo60]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Upper Rocket Hall"
+LocationName="Hall Superior do Foguete"
 
 [ZoneInfo61]
 ; EN: LocationName="RED Main Hall"
-LocationName="RED Main Hall"
+LocationName="Hall Principal Vermelho"
 
 [ZoneInfo62]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Upper Rocket Hall"
+LocationName="Hall Superior do Foguete"
 
 [ZoneInfo64]
 ; EN: LocationName="RED Lower Hall"
-LocationName="RED Lower Hall"
+LocationName="Hall Inferior Vermelho"
 
 [ZoneInfo65]
 ; EN: LocationName="RED Main Room"
-LocationName="RED Main Room"
+LocationName="Sala Principal Vermelha"
 
 [ZoneInfo66]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo67]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo68]
 ; EN: LocationName="Upper Rocket Hall"
-LocationName="Upper Rocket Hall"
+LocationName="Hall Superior do Foguete"
 
 [ZoneInfo69]
 ; EN: LocationName="Mini Hall"
@@ -222,7 +222,7 @@ LocationName="Mini Hall"
 
 [ZoneInfo7]
 ; EN: LocationName="BLUE Sniper Hall"
-LocationName="BLUE Sniper Hall"
+LocationName="Hall do Sniper Azul"
 
 [ZoneInfo70]
 ; EN: LocationName="Mini Hall"
@@ -230,29 +230,29 @@ LocationName="Mini Hall"
 
 [ZoneInfo72]
 ; EN: LocationName="Sniper Nest"
-LocationName="Sniper Nest"
+LocationName="Ninho do Sniper"
 
 [ZoneInfo73]
 ; EN: LocationName="Sniper Nest"
-LocationName="Sniper Nest"
+LocationName="Ninho do Sniper"
 
 [ZoneInfo74]
 ; EN: LocationName="Great Room Hall"
-LocationName="Great Room Hall"
+LocationName="Hall da Grande Sala"
 
 [ZoneInfo76]
 ; EN: LocationName="Great Room Hall"
-LocationName="Great Room Hall"
+LocationName="Hall da Grande Sala"
 
 [ZoneInfo77]
 ; EN: LocationName="Great Room"
-LocationName="Great Room"
+LocationName="Grande Sala"
 
 [ZoneInfo8]
 ; EN: LocationName="BLUE Round Stairs"
-LocationName="BLUE Round Stairs"
+LocationName="Escadas Circulares Azuis"
 
 [ZoneInfo9]
 ; EN: LocationName="Center"
-LocationName="Center"
+LocationName="Centro"
 

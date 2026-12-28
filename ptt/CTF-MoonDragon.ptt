@@ -1,70 +1,70 @@
 ﻿[LevelInfo0]
 ; EN: Title="Moon Dragon"
-Title="Moon Dragon"
+Title="Dragão Lunar"
 
 [LevelSummary]
 ; EN: Title="Moon Dragon"
-Title="Moon Dragon"
+Title="Dragão Lunar"
 ; EN: Description="In the depths of ancient Korea, hidden high up in the Mountain of the Moon Dragon, battles rage between brave warriors."
-Description="In the depths of ancient Korea, hidden high up in the Mountain of the Moon Dragon, battles rage between brave warriors."
+Description="Nas profundezas da antiga Coreia, escondido no alto da Montanha do Dragão Lunar, batalhas acontecem entre guerreiros corajosos."
 
 [Volume10]
 ; EN: LocationName="Red Flag Room"
-LocationName="Red Flag Room"
+LocationName="Sala da Bandeira Vermelha"
 
 [Volume11]
 ; EN: LocationName="Red Base Entrances"
-LocationName="Red Base Entrances"
+LocationName="Entradas da Base Vermelha"
 
 [Volume12]
 ; EN: LocationName="Central Cave"
-LocationName="Central Cave"
+LocationName="Caverna Central"
 
 [Volume14]
 ; EN: LocationName="Blue Shield Side"
-LocationName="Blue Shield Side"
+LocationName="Lado do Escudo Azul"
 
 [Volume17]
 ; EN: LocationName="Blue Base Entrances"
-LocationName="Blue Base Entrances"
+LocationName="Entradas da Base Azul"
 
 [Volume18]
 ; EN: LocationName="Blue Center"
-LocationName="Blue Center"
+LocationName="Centro Azul"
 
 [Volume19]
 ; EN: LocationName="Blue Fortress Area"
-LocationName="Blue Fortress Area"
+LocationName="Área da Fortaleza Azul"
 
 [Volume20]
 ; EN: LocationName="Red Fortress Area"
-LocationName="Red Fortress Area"
+LocationName="Área da Fortaleza Vermelha"
 
 [Volume21]
 ; EN: LocationName="Central Cave"
-LocationName="Central Cave"
+LocationName="Caverna Central"
 
 [Volume3]
 ; EN: LocationName="Red Center"
-LocationName="Red Center"
+LocationName="Centro Vermelho"
 
 [Volume6]
 ; EN: LocationName="Red Shield Side"
-LocationName="Red Shield Side"
+LocationName="Lado do Escudo Vermelho"
 
 [Volume7]
 ; EN: LocationName="Red Side Route"
-LocationName="Red Side Route"
+LocationName="Rota do Lado Vermelho"
 
 [Volume8]
 ; EN: LocationName="Blue Side Route"
-LocationName="Blue Side Route"
+LocationName="Rota do Lado Azul"
 
 [Volume9]
 ; EN: LocationName="Blue Flag Room"
-LocationName="Blue Flag Room"
+LocationName="Sala da Bandeira Azul"
 
 [xBlueFlagBase1]
 ; EN: ObjectiveName="BlueFlag"
-ObjectiveName="BlueFlag"
+ObjectiveName="Bandeira Azul"
 

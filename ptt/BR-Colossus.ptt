@@ -10,11 +10,11 @@ Description="Quando atacando por terra ou através do ar via túneis de impulso,
 
 [Volume0]
 ; EN: LocationName="Blue Rear Base"
-LocationName="Base de Trás Azul"
+LocationName="Base Traseira Azul"
 
 [Volume1]
 ; EN: LocationName="Blue Forward Base"
-LocationName="Base da Frente Azul"
+LocationName="Base Frontal Azul"
 
 [Volume2]
 ; EN: LocationName="Neutral Zone"
@@ -22,11 +22,11 @@ LocationName="Zona Neutra"
 
 [Volume3]
 ; EN: LocationName="Red Forward Base"
-LocationName="Base da Frente Vermelha"
+LocationName="Base Frontal Vermelha"
 
 [Volume4]
 ; EN: LocationName="Red Rear Base"
-LocationName="Base de Trás Vermelha"
+LocationName="Base Traseira Vermelha"
 
 [ZoneInfo1]
 ; EN: LocationName="Red Bunker"

@@ -1,104 +1,104 @@
 ﻿[LevelInfo0]
 ; EN: Title="Geothermal"
-Title="Geothermal"
+Title="Geotérmica"
 
 [LevelSummary]
 ; EN: Title="Geothermal"
-Title="Geothermal"
+Title="Geotérmica"
 
 [Volume0]
 ; EN: LocationName="Middle Walkway"
-LocationName="Middle Walkway"
+LocationName="Passarela do Meio"
 
 [WaterVolume5]
 ; EN: LocationName="Blue Water"
-LocationName="Blue Water"
+LocationName="Água da Equipe Azul"
 
 [WaterVolume7]
 ; EN: LocationName="Red Water"
-LocationName="Red Water"
+LocationName="Água da Equipe Vermelha"
 
 [ZoneInfo0]
 ; EN: LocationName="RED Flag Room"
-LocationName="RED Flag Room"
+LocationName="Sala da Bandeira Vermelha"
 
 [ZoneInfo1]
 ; EN: LocationName="RED Machine Room"
-LocationName="RED Machine Room"
+LocationName="Sala de Máquinas Vermelha"
 
 [ZoneInfo10]
 ; EN: LocationName="BLUE Machine Room"
-LocationName="BLUE Machine Room"
+LocationName="Sala de Máquinas Azul"
 
 [ZoneInfo11]
 ; EN: LocationName="BLUE Water Room"
-LocationName="BLUE Water Room"
+LocationName="Sala de Água Azul"
 
 [ZoneInfo12]
 ; EN: LocationName="RED Flag Room"
-LocationName="RED Flag Room"
+LocationName="Sala da Bandeira Vermelha"
 
 [ZoneInfo13]
 ; EN: LocationName="Middle"
-LocationName="Middle"
+LocationName="Meio"
 
 [ZoneInfo14]
 ; EN: LocationName="RED High Entrance"
-LocationName="RED High Entrance"
+LocationName="Entrada Superior Vermelha"
 
 [ZoneInfo15]
 ; EN: LocationName="BLUE Low Entrance"
-LocationName="BLUE Low Entrance"
+LocationName="Entrada Inferior Azul"
 
 [ZoneInfo19]
 ; EN: LocationName="BLUE High Entrance"
-LocationName="BLUE High Entrance"
+LocationName="Entrada Superior Azul"
 
 [ZoneInfo2]
 ; EN: LocationName="RED Water Room"
-LocationName="RED Water Room"
+LocationName="Sala de Água Vermelha"
 
 [ZoneInfo20]
 ; EN: LocationName="BLUE High Entrance"
-LocationName="BLUE High Entrance"
+LocationName="Entrada Superior Azul"
 
 [ZoneInfo23]
 ; EN: LocationName="BLUE High Entrance"
-LocationName="BLUE High Entrance"
+LocationName="Entrada Superior Azul"
 
 [ZoneInfo24]
 ; EN: LocationName="BLUE Flag Room"
-LocationName="BLUE Flag Room"
+LocationName="Sala da Bandeira Azul"
 
 [ZoneInfo25]
 ; EN: LocationName="BLUE Flag Room"
-LocationName="BLUE Flag Room"
+LocationName="Sala da Bandeira Azul"
 
 [ZoneInfo26]
 ; EN: LocationName="BLUE High Entrance"
-LocationName="BLUE High Entrance"
+LocationName="Entrada Superior Azul"
 
 [ZoneInfo4]
 ; EN: LocationName="RED Low Entrance"
-LocationName="RED Low Entrance"
+LocationName="Entrada Inferior Vermelha"
 
 [ZoneInfo5]
 ; EN: LocationName="RED High Entrance"
-LocationName="RED High Entrance"
+LocationName="Entrada Superior Vermelha"
 
 [ZoneInfo6]
 ; EN: LocationName="RED High Entrance"
-LocationName="RED High Entrance"
+LocationName="Entrada Superior Vermelha"
 
 [ZoneInfo7]
 ; EN: LocationName="BLUE Flag Room"
-LocationName="BLUE Flag Room"
+LocationName="Sala da Bandeira Azul"
 
 [ZoneInfo8]
 ; EN: LocationName="RED High Entrance"
-LocationName="RED High Entrance"
+LocationName="Entrada Superior Vermelha"
 
 [ZoneInfo9]
 ; EN: LocationName="RED Flag Room"
-LocationName="RED Flag Room"
+LocationName="Sala da Bandeira Vermelha"
 

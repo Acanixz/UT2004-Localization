@@ -1,120 +1,120 @@
 ﻿[LevelInfo0]
 ; EN: Title="Chrome"
-Title="Chrome"
+Title="Cromo"
 
 [LevelSummary]
 ; EN: Title="Chrome"
-Title="Chrome"
+Title="Cromo"
 
 [ZoneInfo0]
 ; EN: LocationName="Blue West Generator"
-LocationName="Blue West Generator"
+LocationName="Gerador Oeste Azul"
 
 [ZoneInfo1]
 ; EN: LocationName="Blue Base"
-LocationName="Blue Base"
+LocationName="Base Azul"
 
 [ZoneInfo10]
 ; EN: LocationName="Red East Spawn"
-LocationName="Red East Spawn"
+LocationName="Spawn Leste Vermelho"
 
 [ZoneInfo11]
 ; EN: LocationName="Blue West Entry"
-LocationName="Blue West Entry"
+LocationName="Entrada Oeste Azul"
 
 [ZoneInfo12]
 ; EN: LocationName="Middle - Blue Side"
-LocationName="Middle - Blue Side"
+LocationName="Meio - Lado Azul"
 
 [ZoneInfo13]
 ; EN: LocationName="Middle - Red Side"
-LocationName="Middle - Red Side"
+LocationName="Meio - Lado Vermelho"
 
 [ZoneInfo14]
 ; EN: LocationName="Middle - Red Side"
-LocationName="Middle - Red Side"
+LocationName="Meio - Lado Vermelho"
 
 [ZoneInfo15]
 ; EN: LocationName="Red West Generator"
-LocationName="Red West Generator"
+LocationName="Gerador Oeste Vermelho"
 
 [ZoneInfo16]
 ; EN: LocationName="Red East Entry"
-LocationName="Red East Entry"
+LocationName="Entrada Leste Vermelha"
 
 [ZoneInfo17]
 ; EN: LocationName="Red East Entry"
-LocationName="Red East Entry"
+LocationName="Entrada Leste Vermelha"
 
 [ZoneInfo18]
 ; EN: LocationName="Red West Entry"
-LocationName="Red West Entry"
+LocationName="Entrada Oeste Vermelha"
 
 [ZoneInfo2]
 ; EN: LocationName="Red Base"
-LocationName="Red Base"
+LocationName="Base Vermelha"
 
 [ZoneInfo20]
 ; EN: LocationName="Blue East Spawn"
-LocationName="Blue East Spawn"
+LocationName="Spawn Leste Azul"
 
 [ZoneInfo21]
 ; EN: LocationName="Blue West Spawn"
-LocationName="Blue West Spawn"
+LocationName="Spawn Oeste Azul"
 
 [ZoneInfo22]
 ; EN: LocationName="Middle - East Corridor"
-LocationName="Middle - East Corridor"
+LocationName="Meio - Corredor Leste"
 
 [ZoneInfo23]
 ; EN: LocationName="Red East Generator"
-LocationName="Red East Generator"
+LocationName="Gerador Leste Vermelho"
 
 [ZoneInfo24]
 ; EN: LocationName="Middle - Blue Side"
-LocationName="Middle - Blue Side"
+LocationName="Meio - Lado Azul"
 
 [ZoneInfo25]
 ; EN: LocationName="Blue West Entry"
-LocationName="Blue West Entry"
+LocationName="Entrada Oeste Azul"
 
 [ZoneInfo26]
 ; EN: LocationName="Blue East Entry"
-LocationName="Blue East Entry"
+LocationName="Entrada Leste Azul"
 
 [ZoneInfo27]
 ; EN: LocationName="Middle - Blue Side"
-LocationName="Middle - Blue Side"
+LocationName="Meio - Lado Azul"
 
 [ZoneInfo28]
 ; EN: LocationName="Middle - East Corridor"
-LocationName="Middle - East Corridor"
+LocationName="Meio - Corredor Leste"
 
 [ZoneInfo3]
 ; EN: LocationName="Blue East Generator"
-LocationName="Blue East Generator"
+LocationName="Gerador Leste Azul"
 
 [ZoneInfo4]
 ; EN: LocationName="Red West Entry"
-LocationName="Red West Entry"
+LocationName="Entrada Oeste Vermelha"
 
 [ZoneInfo5]
 ; EN: LocationName="Blue East Entry"
-LocationName="Blue East Entry"
+LocationName="Entrada Leste Azul"
 
 [ZoneInfo6]
 ; EN: LocationName="Middle - Red Side"
-LocationName="Middle - Red Side"
+LocationName="Meio - Lado Vermelho"
 
 [ZoneInfo7]
 ; EN: LocationName="Middle - Blue Side"
-LocationName="Middle - Blue Side"
+LocationName="Meio - Lado Azul"
 
 [ZoneInfo8]
 ; EN: LocationName="Red West Spawn"
-LocationName="Red West Spawn"
+LocationName="Spawn Oeste Vermelho"
 
 [ZoneInfo9]
 ; EN: LocationName="Middle - West Corridor"
-LocationName="Middle - West Corridor"
+LocationName="Meio - Corredor Oeste"
 

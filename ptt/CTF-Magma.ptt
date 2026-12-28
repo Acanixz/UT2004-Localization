@@ -8,89 +8,89 @@ Title="Magma"
 
 [Volume0]
 ; EN: LocationName="Inside Blue Base"
-LocationName="Inside Blue Base"
+LocationName="Dentro da Base Azul"
 
 [Volume1]
 ; EN: LocationName="Inside Red Base"
-LocationName="Inside Red Base"
+LocationName="Dentro da Base Vermelha"
 
 [Volume10]
 ; EN: LocationName="Red Walkways"
-LocationName="Red Walkways"
+LocationName="Passarelas Vermelhas"
 
 [Volume11]
 ; EN: LocationName="Blue Walkways"
-LocationName="Blue Walkways"
+LocationName="Passarelas Azuis"
 
 [Volume2]
 ; EN: LocationName="Upper Red Base"
-LocationName="Upper Red Base"
+LocationName="Base Superior Vermelha"
 
 [Volume3]
 ; EN: LocationName="Upper Blue Base"
-LocationName="Upper Blue Base"
+LocationName="Base Superior Azul"
 
 [Volume4]
 ; EN: LocationName="Red Tower"
-LocationName="Red Tower"
+LocationName="Torre Vermelha"
 
 [Volume5]
 ; EN: LocationName="Blue Tower"
-LocationName="Blue Tower"
+LocationName="Torre Azul"
 
 [Volume6]
 ; EN: LocationName="Blue Tower Bottom"
-LocationName="Blue Tower Bottom"
+LocationName="Fundo da Torre Azul"
 
 [Volume7]
 ; EN: LocationName="Red Tower Bottom"
-LocationName="Red Tower Bottom"
+LocationName="Fundo da Torre Vermelha"
 
 [Volume8]
 ; EN: LocationName="Under Red Base"
-LocationName="Under Red Base"
+LocationName="Debaixo da Base Vermelha"
 
 [Volume9]
 ; EN: LocationName="Under Blue Base"
-LocationName="Under Blue Base"
+LocationName="Debaixo da Base Azul"
 
 [WaterVolume0]
 ; EN: LocationName="Lava Pit"
-LocationName="Lava Pit"
+LocationName="Poço de Lava"
 
 [ZoneInfo0]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo1]
 ; EN: LocationName="BlueSide"
-LocationName="BlueSide"
+LocationName="Lado Azul"
 
 [ZoneInfo2]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo3]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo4]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo5]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo6]
 ; EN: LocationName="Cave"
-LocationName="Cave"
+LocationName="Caverna"
 
 [ZoneInfo7]
 ; EN: LocationName="cave"
-LocationName="cave"
+LocationName="Caverna"
 
 [ZoneInfo8]
 ; EN: LocationName="RedSide"
-LocationName="RedSide"
+LocationName="Lado Vermelho"
 
