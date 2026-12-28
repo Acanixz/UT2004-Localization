@@ -10,11 +10,11 @@ Description="As torres estáticas do fluxo Marakan provaram ser um dos locais ma
 
 [Volume0]
 ; EN: LocationName="Blue Front"
-LocationName="Sala de Fronte Azul"
+LocationName="Frente Azul"
 
 [Volume1]
 ; EN: LocationName="Blue Spawning Area"
-LocationName="Area de Spawn Azul"
+LocationName="Área de Spawn Azul"
 
 [Volume10]
 ; EN: LocationName="Red North Base Ramp"
@@ -50,27 +50,27 @@ LocationName="Rampa Inferior da Fronte Sul Vermelha"
 
 [Volume18]
 ; EN: LocationName="Top Middle Area"
-LocationName="Area Superior do Meio"
+LocationName="Área Superior do Meio"
 
 [Volume19]
 ; EN: LocationName="Tower Area"
-LocationName="Area da Torre"
+LocationName="Área da Torre"
 
 [Volume2]
 ; EN: LocationName="Lower Middle Area"
-LocationName="Area Inferior do Meio"
+LocationName="Área Inferior do Meio"
 
 [Volume20]
 ; EN: LocationName="Blue Front Upper Ramp"
-LocationName="Rampa Superior da Fronte Azul"
+LocationName="Rampa Superior da Frente Azul"
 
 [Volume21]
 ; EN: LocationName="Blue Front Upper Ramp"
-LocationName="Rampa Superior da Fronte Azul"
+LocationName="Rampa Superior da Frente Azul"
 
 [Volume22]
 ; EN: LocationName="Blue Front Upper Ramp"
-LocationName="Rampa Superior da Fronte Azul"
+LocationName="Rampa Superior da Frente Azul"
 
 [Volume23]
 ; EN: LocationName="Red Front Upper Ramp"
@@ -102,7 +102,7 @@ LocationName="Plataforma de Escudo"
 
 [Volume3]
 ; EN: LocationName="Red Spawning Area"
-LocationName="Area de Spawn Vermelha"
+LocationName="Área de Spawn Vermelha"
 
 [Volume4]
 ; EN: LocationName="Red Front"
@@ -126,7 +126,7 @@ LocationName="Fronte Vermelha"
 
 [Volume9]
 ; EN: LocationName="Blue Front"
-LocationName="Fronte Azul"
+LocationName="Frente Azul"
 
 [ZoneInfo0]
 ; EN: LocationName="Outside"
