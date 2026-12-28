@@ -14,89 +14,89 @@ LocationName="Caverna"
 
 [ZoneInfo1]
 ; EN: LocationName="BLUE Armor Entrance"
-LocationName="Entrada da Armadura AZUL"
+LocationName="Entrada da Armadura Azul"
 
 [ZoneInfo10]
 ; EN: LocationName="BLUE Main Entrance"
-LocationName="Entrada Principal AZUL"
+LocationName="Entrada Principal Azul"
 
 [ZoneInfo11]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="Sala de Bombas AZUL"
+LocationName="Sala de Bombas Azul"
 
 [ZoneInfo12]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="Sala de Bombas AZUL"
+LocationName="Sala de Bombas Azul"
 
 [ZoneInfo13]
 ; EN: LocationName="BLUE BioRifle Entrance"
-LocationName="Sala de Rifle Bio AZUL"
+LocationName="Entrada do Rifle Bio Azul"
 
 [ZoneInfo14]
 ; EN: LocationName="RED Bomb Room"
-LocationName="Sala de Bombas VERMELHA"
+LocationName="Sala de Bombas Vermelha"
 
 [ZoneInfo15]
 ; EN: LocationName="RED BioRifle Entrance"
-LocationName="Sala de Rifle Bio VERMELHA"
+LocationName="Entrada do Rifle Bio Vermelha"
 
 [ZoneInfo16]
 ; EN: LocationName="RED Armor Entrance"
-LocationName="Entrada da Armadura VERMELHA"
+LocationName="Entrada da Armadura Vermelha"
 
 [ZoneInfo17]
 ; EN: LocationName="RED Armor Entrance"
-LocationName="Entrada da Armadura VERMELHA"
+LocationName="Entrada da Armadura Vermelha"
 
 [ZoneInfo18]
 ; EN: LocationName="RED BioRifle Entrance"
-LocationName="Sala de Rifle Bio VERMELHA"
+LocationName="Entrada do Rifle Bio Vermelha"
 
 [ZoneInfo19]
 ; EN: LocationName="RED Main Entrance"
-LocationName="Entrada Principal VERMELHA"
+LocationName="Entrada Principal Vermelha"
 
 [ZoneInfo20]
 ; EN: LocationName="RED BioRifle Entrance"
-LocationName="Sala de Rifle Bio VERMELHA"
+LocationName="Entrada do Rifle Bio Vermelha"
 
 [ZoneInfo21]
 ; EN: LocationName="RED Bomb Room"
-LocationName="Sala de Bombas VERMELHA"
+LocationName="Sala de Bombas Vermelha"
 
 [ZoneInfo22]
 ; EN: LocationName="RED Bomb Room"
-LocationName="Sala de Bombas VERMELHA"
+LocationName="Sala de Bombas Vermelha"
 
 [ZoneInfo23]
 ; EN: LocationName="RED Armor Entrance"
-LocationName="Entrada da Armadura VERMELHA"
+LocationName="Entrada da Armadura Vermelha"
 
 [ZoneInfo3]
 ; EN: LocationName="BLUE Bomb Room"
-LocationName="Sala de Bombas AZUL"
+LocationName="Sala de Bombas Azul"
 
 [ZoneInfo4]
 ; EN: LocationName="BLUE Pillar Room"
-LocationName="Sala do Pilar AZUL"
+LocationName="Sala do Pilar Azul"
 
 [ZoneInfo5]
 ; EN: LocationName="BLUE BioRifle Entrance"
-LocationName="Sala de Rifle Bio AZUL"
+LocationName="Entrada do Rifle Bio Azul"
 
 [ZoneInfo6]
 ; EN: LocationName="BLUE Armor Entrance"
-LocationName="Entrada da Armadura AZUL"
+LocationName="Entrada da Armadura Azul"
 
 [ZoneInfo7]
 ; EN: LocationName="RED Pillar Room"
-LocationName="Sala do Pilar VERMELHA"
+LocationName="Sala do Pilar Vermelha"
 
 [ZoneInfo8]
 ; EN: LocationName="BLUE Armor Entrance"
-LocationName="Entrada da Armadura AZUL"
+LocationName="Entrada da Armadura Azul"
 
 [ZoneInfo9]
 ; EN: LocationName="BLUE BioRifle Entrance"
-LocationName="Sala de Rifle Bio AZUL"
+LocationName="Entrada do Rifle Bio Azul"
 
